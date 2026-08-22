@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 Page Not Found | Stackly</title>
+  <meta name="description" content="The page you are looking for does not exist. Return to Stackly dashboard or home.">
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="main-header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">
+        <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+                <div class="nav-actions">
+          <a href="login.html" class="nav-btn">Login ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 404 Hero Section -->
+  <section class="subpage-hero" style="min-height: 85vh; display: flex; align-items: center; justify-content: center;">
+    <div class="subpage-hero-overlay"></div>
+    <div class="subpage-hero-content" style="max-width: 600px; padding: 2rem 0;">
+      <h1 class="subpage-title" style="font-size: 8rem; color: var(--accent-green); line-height: 1; margin-bottom: 1rem; text-shadow: 0 0 40px rgba(180, 240, 36, 0.25);">404</h1>
+      <h2 style="font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text-light); margin-bottom: 1.5rem;">Lost in the Ledger?</h2>
+      <p class="subpage-desc" style="font-size: 1.1rem; color: var(--text-light-muted); line-height: 1.6; margin-bottom: 2.5rem; max-width: 500px; margin-left: auto; margin-right: auto;">
+        The page you are looking for might have been archived, name-changed, or is temporarily unavailable. Let's get your numbers back on track.
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; max-width: 360px; margin: 0 auto;">
+        <button onclick="history.back()" class="btn btn-secondary" style="flex: 1; border: 1.5px solid var(--border-color-dark); background: transparent; color: var(--text-light); padding: 0.95rem; border-radius: 12px; font-weight: 700; font-family: inherit; font-size: 0.95rem; cursor: pointer; transition: all 0.3s ease;">
+          ← Go Back
+        </button>
+        <a href="index.html" class="btn btn-primary" style="flex: 1; background-color: var(--accent-green); color: var(--bg-dark); padding: 0.95rem; border-radius: 12px; font-weight: 700; text-align: center; font-size: 0.95rem; transition: all 0.3s ease;">
+          Home Portal
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <!-- Column 1: Logo & Info -->
+      <div class="footer-col col-info">
+        <a href="index.html" class="logo footer-logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+        </a>
+        <p class="footer-about-text">
+          Providing top-notch accounting, tax compliance, and strategic CFO advisory services. We scale with your growth.
+        </p>
+      </div>
+
+      <!-- Column 2: Services -->
+      <div class="footer-col">
+        <h4 class="footer-heading">services</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="blog.html">Insights Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Info</h4>
+        <address class="footer-contact">
+          <p>Email: <a href="mailto:hello@stackly.com">hello@stackly.com</a></p>
+          <p>Phone: +91 (000) 000-0000</p>
+          <p>Address: Stackly Salem Office, Salem, Tamil Nadu, India</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Services LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

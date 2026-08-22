@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Stackly</title>
+  <meta name="description" content="Create your Stackly account to set up your business profile, request onboarding services, and access secure cloud bookkeeping tools.">
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="main-header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">
+        <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+                <div class="nav-actions">
+          <a href="login.html" class="nav-btn">Login ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-layout-redesign">
+    <!-- Visual Column (Left Side) -->
+    <div class="auth-visual-side">
+      <!-- Top Logo inside visual side -->
+      <div class="auth-visual-logo">
+        <a href="index.html" class="logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+          <span class="logo-text" style="color: #3B82F6;">STACKLY</span>
+        </a>
+      </div>
+
+      <!-- Middle Content: Bullet List -->
+      <div class="auth-bullets-content">
+        <h2 class="auth-bullets-title">Build a Better Financial Future.</h2>
+        <ul class="auth-bullets-list">
+          <li>
+            <span class="bullet-check-icon">✓</span>
+            <span><strong>Live financial dashboards</strong> from day one</span>
+          </li>
+          <li>
+            <span class="bullet-check-icon">✓</span>
+            <span><strong>A dedicated advisory team</strong>, not a ticket queue</span>
+          </li>
+          <li>
+            <span class="bullet-check-icon">✓</span>
+            <span><strong>Tax, audit, and CFO support</strong> under one roof</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Bottom Statistics -->
+      <div class="auth-stats-container">
+        <div class="auth-stat-item">
+          <span class="auth-stat-num">2,500+</span>
+          <span class="auth-stat-label">Businesses</span>
+        </div>
+        <div class="auth-stat-item">
+          <span class="auth-stat-num">98%</span>
+          <span class="auth-stat-label">Retention</span>
+        </div>
+        <div class="auth-stat-item">
+          <span class="auth-stat-num">$2.4B+</span>
+          <span class="auth-stat-label">Managed</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form Column (Right Side) -->
+    <div class="auth-form-side">
+      <div class="auth-form-inner">
+        <h2>Create Your Account</h2>
+        <p class="subtitle">Set up access to the Stackly client portal.</p>
+
+        <form class="auth-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Account registration simulated!'); window.location.href='login.html';">
+          <div class="auth-input-group">
+            <input type="text" id="fullname" class="auth-input" required>
+            <label for="fullname" class="auth-label">Full Name</label>
+          </div>
+
+          <div class="auth-input-group">
+            <input type="email" id="email" class="auth-input"  required>
+            <label for="email" class="auth-label">Work Email</label>
+          </div>
+
+          <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="auth-input-group">
+              <input type="text" id="company" class="auth-input"  required>
+              <label for="company" class="auth-label">Company</label>
+            </div>
+            <div class="auth-input-group">
+              <input type="tel" id="phone" class="auth-input"  required>
+              <label for="phone" class="auth-label">Phone</label>
+            </div>
+          </div>
+
+          <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="auth-input-group">
+              <input type="password" id="password" class="auth-input"  required>
+              <label for="password" class="auth-label">Password</label>
+            </div>
+            <div class="auth-input-group">
+              <input type="password" id="confirm-password" class="auth-input"  required>
+              <label for="confirm-password" class="auth-label">Confirm Password</label>
+            </div>
+          </div>
+
+          <div class="auth-options">
+            <label class="checkbox-label" style="display: flex; align-items: flex-start; gap: 0.5rem; line-height: 1.4; font-size: 0.85rem;">
+              <input type="checkbox" id="terms" required style="margin-top: 3px;">
+              <span>I agree to Stackly's <a href="#" style="color: #3B82F6; font-weight: 700;">Terms of Service</a> and <a href="#" style="color: #3B82F6; font-weight: 700;">Privacy Policy</a>.</span>
+            </label>
+          </div>
+
+          <button type="submit" class="auth-btn">Create Account ↗</button>
+        </form>
+
+        <p class="redirect-text">
+          Already have an account? <a href="login.html">Sign In</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <!-- Column 1: Logo & Info -->
+      <div class="footer-col col-info">
+        <a href="index.html" class="logo footer-logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+        </a>
+        <p class="footer-about-text">
+          Providing top-notch accounting, tax compliance, and strategic CFO advisory services. We scale with your growth.
+        </p>
+      </div>
+
+      <!-- Column 2: Services -->
+      <div class="footer-col">
+        <h4 class="footer-heading">services</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="blog.html">Insights Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Info</h4>
+        <address class="footer-contact">
+          <p>Email: <a href="mailto:hello@stackly.com">hello@stackly.com</a></p>
+          <p>Phone: +91 (000) 000-0000</p>
+          <p>Address: Stackly Salem Office, Salem, Tamil Nadu, India</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Services LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stackly | Professional Accounting & CFO Advisory Services</title>
+  <meta name="description" content="Numbers tell the story. Stackly helps you write what's next. Premium bookkeeping, tax compliance, and CFO advisory for growing businesses.">
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="main-header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">
+        <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+                <div class="nav-actions">
+          <a href="login.html" class="nav-btn">Login ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Numbers Tell the Story.<br>
+          Stackly Helps You Write<br>
+          <span class="accent-text">What's Next.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Learn accounting or let our experts do it for you. We provide top-notch accounting services for your business.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">Explore Services</a>
+          <a href="#contact" class="btn btn-secondary">Talk to Expert</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Bar Section -->
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="stat-item">
+        <h3 class="stat-number">15+</h3>
+        <p class="stat-label">Years of Experience</p>
+      </div>
+      <div class="stat-item">
+        <h3 class="stat-number">2,500+</h3>
+        <p class="stat-label">Satisfied Clients</p>
+      </div>
+      <div class="stat-item">
+        <h3 class="stat-number">99%</h3>
+        <p class="stat-label">Retention Rate</p>
+      </div>
+      <div class="stat-item">
+        <h3 class="stat-number">₹2.4B+</h3>
+        <p class="stat-label">Funds Raised</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bento Grid Services Section -->
+  <section class="services-section" id="services">
+    <div class="section-container">
+      <div class="services-header">
+        <div class="services-title-group">
+          <span class="overhead-tag">— WHAT WE DO</span>
+          <h2 class="section-title">Stackly Does More Than Keep the Books.</h2>
+        </div>
+        <p class="services-header-desc">
+          We turn financial complexity into clarity, strategy, and momentum.
+        </p>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="bento-grid">
+        <!-- Card 1: Accounting & Bookkeeping -->
+        <div class="bento-card card-accounting">
+          <div class="card-image-wrapper">
+            <img src="assets/accounting.webp" alt="Accounting Workspace" class="card-image" loading="lazy">
+            <div class="image-label">ACCOUNTING WORKSPACE</div>
+          </div>
+          <div class="card-content">
+            <span class="card-number">01</span>
+            <h3 class="card-title">Accounting & Bookkeeping</h3>
+            <p class="card-text">Accurate, real-time books that give you a clear read on the business every single month.</p>
+            <a href="services.html" class="card-link">Learn more <span class="arrow">→</span></a>
+          </div>
+        </div>
+
+        <!-- Card 2: Tax Advisory (TALL) -->
+        <div class="bento-card card-taxation">
+          <div class="card-content">
+            <span class="card-number">02</span>
+            <h3 class="card-title">Tax Advisory</h3>
+            <p class="card-text">Proactive tax strategy that protects margin and stays ahead of every filing deadline.</p>
+            <a href="services.html" class="card-link">Learn more <span class="arrow">→</span></a>
+          </div>
+          <div class="card-image-wrapper">
+            <img src="assets/taxation.webp" alt="Tax Planning Session" class="card-image" loading="lazy">
+            <div class="image-label">TAX PLANNING SESSION</div>
+          </div>
+        </div>
+
+        <!-- Card 3: Audit & Assurance -->
+        <div class="bento-card card-audit">
+          <div class="card-image-wrapper">
+            <img src="assets/audit.webp" alt="Audit Review" class="card-image" loading="lazy">
+            <div class="image-label">AUDIT REVIEW</div>
+          </div>
+          <div class="card-content">
+            <span class="card-number">03</span>
+            <h3 class="card-title">Audit & Assurance</h3>
+            <p class="card-text">Independent, rigorous assurance that builds trust with investors and stakeholders.</p>
+          </div>
+        </div>
+
+        <!-- Card 4: CFO Advisory -->
+        <div class="bento-card card-cfo">
+          <div class="card-image-wrapper cfo-css-image">
+            <div class="cfo-logo-symbol">C</div>
+            <div class="image-label">CFO ADVISORY MEETING</div>
+          </div>
+          <div class="card-content">
+            <span class="card-number">04</span>
+            <h3 class="card-title">CFO Advisory</h3>
+            <p class="card-text">Senior financial leadership on demand, guiding capital, cash flow, and growth decisions.</p>
+          </div>
+        </div>
+
+        <!-- Card 5: Business Advisory (TALL) -->
+        <div class="bento-card card-valuation">
+          <div class="card-content">
+            <span class="card-number">05</span>
+            <h3 class="card-title">Business Advisory</h3>
+            <p class="card-text">Strategic counsel on structure, forecasting, and the decisions that shape the next stage.</p>
+          </div>
+          <div class="card-image-wrapper">
+            <img src="assets/valuation.webp" alt="Advisory Strategy Board" class="card-image" loading="lazy">
+            <div class="image-label">ADVISORY STRATEGY BOARD</div>
+          </div>
+        </div>
+
+        <!-- Card 6: Payroll & Compliance -->
+        <div class="bento-card card-payroll">
+          <div class="card-content">
+            <span class="card-number">06</span>
+            <h3 class="card-title">Payroll & Compliance</h3>
+            <p class="card-text">Payroll, filings, and regulatory compliance handled end-to-end, without the friction.</p>
+          </div>
+          <div class="card-image-wrapper">
+            <img src="assets/payroll.webp" alt="Payroll Operations" class="card-image" loading="lazy">
+            <div class="image-label">PAYROLL OPERATIONS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section (How It Works) -->
+  <section class="process-section" id="process">
+    <div class="section-container">
+      <div class="process-header" style="text-align: center; margin-bottom: 4rem;">
+        <span class="overhead-tag">— THE STACKLY JOURNEY</span>
+        <h2 class="section-title">How We Get Your Books in Order</h2>
+        <p class="section-desc" style="max-width: 600px; margin: 0 auto; color: var(--text-secondary); margin-top: 1rem;">
+          We make onboarding simple, seamless, and secure. Transition from chaotic spreadsheets to audit-ready statements in four steps.
+        </p>
+      </div>
+      <div class="process-steps-grid">
+        <div class="process-card">
+          <div class="step-num">01</div>
+          <h3 class="step-title">Connect Accounts</h3>
+          <p class="step-text">Securely connect your bank feeds, credit cards, and invoicing platforms in a few clicks.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">02</div>
+          <h3 class="step-title">Clean Up History</h3>
+          <p class="step-text">Our specialists trace, categorize, and reconcile your historical transactions to build a solid foundation.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">03</div>
+          <h3 class="step-title">Meet Your CPA</h3>
+          <p class="step-text">Get assigned a dedicated certified advisor who gets to know your business, margins, and goals.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">04</div>
+          <h3 class="step-title">Scale with Insight</h3>
+          <p class="step-text">Receive audit-ready monthly close logs, live BI dashboards, and strategic tax advice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mid-page Callout Section -->
+  <section class="intelligence-section">
+    <div class="intelligence-container">
+      <div class="intelligence-content">
+        <span class="overhead-tag accent-text">— THE STACKLY APPROACH</span>
+        <h2 class="intelligence-title">From Financial Records to Business Intelligence.</h2>
+        <p class="intelligence-text">
+          Stackly combines professional human advisory with secure cloud technology, and structured workflows. We help business owners make better decisions, accelerate reporting, and stay compliant.
+        </p>
+        <a href="services.html" class="btn btn-accent">Explore the Platform <span class="arrow">→</span></a>
+      </div>
+      <div class="intelligence-img-wrapper">
+        <img src="assets/intelligence.webp" alt="Financial Analytics Dashboard" class="intelligence-img" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculator Section -->
+  <section class="calc-section" id="calculator">
+    <div class="section-container">
+      <div class="calc-layout">
+        <div class="calc-info-side">
+          <span class="overhead-tag">— FINANCIAL PLANNING</span>
+          <h2 class="section-title">Calculate Your Runway</h2>
+          <p style="color: var(--text-secondary); margin-top: 1rem; margin-bottom: 2rem;">
+            Enter your current financials to estimate your startup runway and discover how much runway you can extend by optimization.
+          </p>
+          <div class="calc-inputs-group">
+            <div class="calc-input-row">
+              <label for="cashBal">Current Cash Balance (₹)</label>
+              <input type="number" id="cashBal" value="5000000" step="50000" oninput="calculateRunway()">
+            </div>
+            <div class="calc-input-row">
+              <label for="monthlyBurn">Monthly Burn Rate (₹)</label>
+              <input type="number" id="monthlyBurn" value="400000" step="10000" oninput="calculateRunway()">
+            </div>
+          </div>
+        </div>
+        <div class="calc-result-side">
+          <div class="calc-result-card">
+            <h4 style="color: var(--text-light-muted); font-size: 0.85rem; text-transform: uppercase; tracking: 0.1em;">ESTIMATED RUNWAY</h4>
+            <div class="runway-result" id="runwayVal">12.5 Months</div>
+            <p style="color: var(--text-light-muted); font-size: 0.9rem; margin-top: 1rem; line-height: 1.5;" id="runwayTip">
+              Your cash position is healthy. Focus on optimizing tax deductions to extend runway further.
+            </p>
+            <div style="margin-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+              <div>
+                <span style="font-size:0.8rem; color:#9AA2B1; display:block;">With Stackly Tax Strategy</span>
+                <strong style="color: var(--accent-green); font-size: 1.15rem;" id="extendedRunway">+2.1 Mos Extra</strong>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.85rem; border-radius: 8px; background-color: var(--accent-green); color: var(--bg-dark);">Unlock Savings</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values Section -->
+  <section class="values-section" id="about">
+    <div class="section-container">
+      <span class="overhead-tag">OUR VALUES</span>
+      <h2 class="section-title max-w-xl">Your Numbers Aren't Just Metrics. They Should Help You Move Forward.</h2>
+      
+      <div class="values-grid">
+        <div class="value-item">
+          <span class="value-num">01</span>
+          <h3 class="value-title">Strategic Thinking</h3>
+          <p class="value-desc">We don't just calculate numbers; we interpret them to support your long-term roadmap.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-num">02</span>
+          <h3 class="value-title">Human Expertise</h3>
+          <p class="value-desc">Our certified public accountants bring decades of combined experience across diverse sectors.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-num">03</span>
+          <h3 class="value-title">Modern Technology</h3>
+          <p class="value-desc">We use the latest secure cloud accounting software to deliver real-time financial tracking.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-num">04</span>
+          <h3 class="value-title">Long-Term Partnership</h3>
+          <p class="value-desc">We build close, trusted advisory relationships that support your growth at every milestone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Advisors Section -->
+  <section class="advisors-section" id="advisors">
+    <div class="section-container">
+      <div class="advisors-header" style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3.5rem; flex-wrap: wrap; gap: 1.5rem;">
+        <div>
+           <span class="overhead-tag">— EXPERT TEAM</span>
+           <h2 class="section-title" style="margin: 0;">Dedicated CPAs and Advisory Partners</h2>
+        </div>
+        <p style="max-width: 450px; color: var(--text-secondary);">
+          Get backed by top-tier tax attorneys, bookkeepers, and corporate advisors who work directly in your sector.
+        </p>
+      </div>
+      <div class="advisors-grid">
+        <div class="advisor-card-profile">
+          <div class="adv-avatar-wrap">🔑</div>
+          <div class="adv-details">
+            <h3>Sarah L.</h3>
+            <span class="adv-title">Senior Partner, CPA</span>
+            <p class="adv-desc">Ex-Big Four. Specializes in startup R&D tax credits, corporate audits, and cross-border restructuring.</p>
+          </div>
+        </div>
+        <div class="advisor-card-profile">
+          <div class="adv-avatar-wrap">📊</div>
+          <div class="adv-details">
+            <h3>Dinesh R.</h3>
+            <span class="adv-title">Bookkeeping Principal</span>
+            <p class="adv-desc">Led compliance for 120+ SME enterprises. Specialized in Indian GST reconciliations and Tally/QBO migration.</p>
+          </div>
+        </div>
+        <div class="advisor-card-profile">
+          <div class="adv-avatar-wrap">💼</div>
+          <div class="adv-details">
+            <h3>Vivek K.</h3>
+            <span class="adv-title">Strategic CFO Partner</span>
+            <p class="adv-desc">Provides series funding financial scaling plans, custom BI dashboard design, and investor pitch deck metrics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries Grid Section -->
+  <section class="industries-section">
+    <div class="section-container">
+      <div class="industries-header">
+        <div class="industries-title-group">
+          <span class="overhead-tag">OUR SECTORS</span>
+          <h2 class="section-title">Financial Expertise Across Industries.</h2>
+        </div>
+        <p class="industries-desc">
+          Our services are designed to meet the unique regulatory, taxation, and operational needs of a wide range of industries.
+        </p>
+      </div>
+
+      <div class="industries-grid">
+        <!-- Tech -->
+        <div class="industry-card">
+          <img src="assets/ind_tech.webp" alt="Technology Sector" class="industry-img" loading="lazy">
+          <div class="industry-overlay"></div>
+          <h3 class="industry-name">Technology</h3>
+        </div>
+        <!-- Real Estate -->
+        <div class="industry-card">
+          <img src="assets/ind_realestate.webp" alt="Real Estate Sector" class="industry-img" loading="lazy">
+          <div class="industry-overlay"></div>
+          <h3 class="industry-name">Real Estate</h3>
+        </div>
+        <!-- Healthcare -->
+        <div class="industry-card">
+          <img src="assets/ind_healthcare.webp" alt="Healthcare Sector" class="industry-img" loading="lazy">
+          <div class="industry-overlay"></div>
+          <h3 class="industry-name">Healthcare</h3>
+        </div>
+        <!-- Retail -->
+        <div class="industry-card">
+          <img src="assets/ind_retail.webp" alt="Retail & E-commerce" class="industry-img" loading="lazy">
+          <div class="industry-overlay"></div>
+          <h3 class="industry-name">Retail & E-commerce</h3>
+        </div>
+        <!-- Manufacturing -->
+        <div class="industry-card">
+          <img src="assets/ind_manufacturing.webp" alt="Manufacturing" class="industry-img" loading="lazy">
+          <div class="industry-overlay"></div>
+          <h3 class="industry-name">Manufacturing</h3>
+        </div>
+        <!-- Professional Services -->
+        <div class="industry-card">
+          <img src="assets/ind_services.webp" alt="Professional Services" class="industry-img" loading="lazy">
+          <div class="industry-overlay"></div>
+          <h3 class="industry-name">Professional Services</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Section -->
+  <section class="testimonial-section">
+    <div class="testimonial-container">
+      <div class="testimonial-image-column">
+        <img src="assets/testimonial.webp" alt="Client Testimonial" class="testimonial-img" loading="lazy">
+      </div>
+      <div class="testimonial-content">
+        <blockquote class="testimonial-quote">
+          "Stackly doesn't just report our numbers. They help us understand what our numbers mean."
+        </blockquote>
+        <div class="testimonial-meta">
+          <h4 class="testimonial-author">JANE DOE</h4>
+          <p class="testimonial-role">CEO of TechCorp</p>
+        </div>
+        <a href="#" class="btn btn-dark">Meet Our Clients</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="section-container" style="max-width: 900px;">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <span class="overhead-tag">— CLEAR ANSWERS</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-accordion-group">
+        <div class="faq-item-row" onclick="toggleFaq(this)">
+          <div class="faq-question-bar">
+            <h3>What accounting software does Stackly support?</h3>
+            <span class="faq-icon-indicator">+</span>
+          </div>
+          <div class="faq-answer-block">
+            <p>We work natively with QuickBooks Online, Xero, Zoho Books, Tally, and custom ERP files. Our team handles complete data integration and migration for you.</p>
+          </div>
+        </div>
+        <div class="faq-item-row" onclick="toggleFaq(this)">
+          <div class="faq-question-bar">
+            <h3>How often are my bookkeeping records updated?</h3>
+            <span class="faq-icon-indicator">+</span>
+          </div>
+          <div class="faq-answer-block">
+            <p>Your records are kept updated in real-time. Reconciliations are finished weekly, and a comprehensive audit-ready close report is delivered to your client portal by the 7th of every month.</p>
+          </div>
+        </div>
+        <div class="faq-item-row" onclick="toggleFaq(this)">
+          <div class="faq-question-bar">
+            <h3>Can you handle tax filings for international offices?</h3>
+            <span class="faq-icon-indicator">+</span>
+          </div>
+          <div class="faq-answer-block">
+            <p>Yes, we specialize in cross-border taxes, transfer pricing strategies, corporate filings, GST, and TDS. We ensure compliance across both domestic and foreign jurisdictions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Orange Bottom CTA Section -->
+  <section class="cta-section">
+    <div class="cta-container">
+      <h2 class="cta-title">Ready to Make Your Numbers Work Harder?</h2>
+      <p class="cta-desc">Schedule a consultation with our financial experts today.</p>
+      <a href="#contact" class="btn btn-dark-pill">Book a Consultation</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer" id="contact">
+    <div class="footer-container">
+      <!-- Column 1: Logo & Info -->
+      <div class="footer-col col-info">
+        <a href="index.html" class="logo footer-logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+        </a>
+        <p class="footer-about-text">
+          Providing top-notch accounting, tax compliance, and strategic CFO advisory services. We scale with your growth.
+        </p>
+      </div>
+
+      <!-- Column 2: Services -->
+      <div class="footer-col">
+        <h4 class="footer-heading">services</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Insights Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Info</h4>
+        <address class="footer-contact">
+          <p>Email: <a href="mailto:hello@stackly.com">hello@stackly.com</a></p>
+          <p>Phone: +91 (000) 000-0000</p>
+          <p>Address: Stackly Salem Office, Salem, Tamil Nadu, India</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Services LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+  <script src="animations.js"></script>
+  <script>
+    // FAQ Accordion Toggle
+    function toggleFaq(row) {
+      row.classList.toggle('active');
+    }
+
+    // Runway Calculator Logic
+    function calculateRunway() {
+      const cash = parseFloat(document.getElementById('cashBal').value) || 0;
+      const burn = parseFloat(document.getElementById('monthlyBurn').value) || 0;
+      const runwayVal = document.getElementById('runwayVal');
+      const runwayTip = document.getElementById('runwayTip');
+      const extendedRunway = document.getElementById('extendedRunway');
+      
+      if (burn <= 0) {
+        runwayVal.innerText = "Infinite";
+        runwayTip.innerText = "No burn rate detected. Cash balance will last indefinitely.";
+        extendedRunway.innerText = "+0.0 Mos";
+        return;
+      }
+      
+      const months = cash / burn;
+      runwayVal.innerText = months.toFixed(1) + " Months";
+      
+      const extended = months * 0.15; // assume 15% saving
+      extendedRunway.innerText = "+" + extended.toFixed(1) + " Mos Extra";
+      
+      if (months < 6) {
+        runwayTip.innerText = "Caution: Runway is below 6 months. Consider tax restructures and immediate CPA assistance to conserve capital.";
+        runwayTip.style.color = "#FF4D6D";
+      } else if (months < 12) {
+        runwayTip.innerText = "Moderate runway. Stackly R&D credits advisory can help unlock additional government rebates.";
+        runwayTip.style.color = "#9AA2B1";
+      } else {
+        runwayTip.innerText = "Healthy threshold. Maintain efficiency with monthly bookkeeping logs and structured payroll advice.";
+        runwayTip.style.color = "#9AA2B1";
+      }
+    }
+    // Initialize runway calculations on load
+    calculateRunway();
+  </script>
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Dashboard | Stackly</title>
+  <meta name="description" content="Manage your business financials, runway tracking, and communicate with your dedicated Stackly CPA advisor.">
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Chart.js CDN for stunning dashboard metrics -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-body">
+
+  <!-- Mobile Top Header Bar -->
+  <header class="dashboard-mobile-header">
+    <div class="mobile-logo">
+      <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 24px; width: auto; object-fit: contain; display: block;">
+    </div>
+    <button class="dashboard-sidebar-toggle" id="sidebarToggle" aria-label="Toggle Menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </header>
+
+  <div class="dashboard-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="sidebar-top">
+        <a href="index.html" class="logo sidebar-logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 28px; width: auto; object-fit: contain; display: block;">
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <ul class="sidebar-menu">
+          <li><a href="#" class="sidebar-link active"><span class="nav-icon">📊</span> Overview</a></li>
+          <li><a href="404.html" class="sidebar-link"><span class="nav-icon">💼</span> Services</a></li>
+          <li><a href="404.html" class="sidebar-link"><span class="nav-icon">💡</span> Blog & Insights</a></li>
+          <li><a href="404.html" class="sidebar-link"><span class="nav-icon">🏢</span> About Us</a></li>
+          <li><a href="404.html" class="sidebar-link"><span class="nav-icon">📞</span> Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- CPA Advisor Block -->
+      <div class="advisor-block">
+        <div class="advisor-avatar">
+          <div class="avatar-circle">DR</div>
+          <span class="status-dot online"></span>
+        </div>
+        <div class="advisor-info">
+          <h4>Dinesh R.</h4>
+          <p>Your Dedicated Advisor</p>
+        </div>
+        <a href="#messages-anchor" class="advisor-btn">Message Advisor</a>
+      </div>
+
+      <!-- User Profile Card -->
+      <div class="sidebar-user-card">
+        <div class="user-avatar-placeholder">👤</div>
+        <div class="user-details">
+          <h4 id="userEmailDisplay">client@acme.com</h4>
+          <p>Client Portal</p>
+        </div>
+        <a href="index.html" class="sidebar-logout-btn" title="Logout">Logout</a>
+      </div>
+    </aside>
+
+    <!-- Sidebar Overlay for Mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Dashboard Area -->
+    <main class="dashboard-main">
+      <!-- Top header bar -->
+      <div class="dashboard-topbar">
+        <div class="topbar-title-group">
+          <h1>Financial Dashboard</h1>
+          <p>Acme Corporation • <span id="currentDateDisplay">August 19, 2026</span></p>
+        </div>
+        
+        <div class="topbar-actions">
+          <div class="bank-feed-status">
+            <span class="pulse-dot"></span>
+            Bank Feed Connected
+          </div>
+          <button class="dashboard-action-btn" onclick="document.getElementById('fileUploadInput').click();">📤 Upload Doc</button>
+          <input type="file" id="fileUploadInput" style="display: none;" onchange="handleFileUpload(event)">
+          <a href="404.html" class="dashboard-action-btn primary-btn">📞 Request CFO Call</a>
+        </div>
+      </div>
+
+      <!-- Financial Metrics Grid -->
+      <div class="metrics-grid">
+        <!-- Card 1 -->
+        <div class="metric-card">
+          <span class="metric-label">CASH BALANCE</span>
+          <div class="metric-value-row">
+            <h3>₹4,284,910</h3>
+            <span class="metric-trend up">+4.2%</span>
+          </div>
+          <p class="metric-footnote">Updated 2 hours ago</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="metric-card">
+          <span class="metric-label">MONTHLY BURN RATE</span>
+          <div class="metric-value-row">
+            <h3>₹350,000</h3>
+            <span class="metric-trend down">-2.1%</span>
+          </div>
+          <p class="metric-footnote">Avg. over last 3 months</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="metric-card">
+          <span class="metric-label">CASH RUNWAY</span>
+          <div class="metric-value-row">
+            <h3>12.2 mos</h3>
+            <div class="runway-progress-bar-wrapper">
+              <div class="runway-progress-bar" style="width: 80%; background-color:#B4F024;"></div>
+            </div>
+          </div>
+          <p class="metric-footnote">Healthy threshold (> 6 mos)</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="metric-card">
+          <span class="metric-label">NET INCOME (MTD)</span>
+          <div class="metric-value-row">
+            <h3>₹180,500</h3>
+            <span class="metric-trend up">+8.5%</span>
+          </div>
+          <p class="metric-footnote">Month-to-date performance</p>
+        </div>
+      </div>
+
+      <!-- Chart and Tasks Grid -->
+      <div class="dashboard-grid-split">
+        <!-- Chart Pane -->
+        <div class="dashboard-pane chart-pane">
+          <div class="pane-header">
+            <h3>Cash Inflow vs Outflow</h3>
+            <span class="pane-tag">Last 6 Months</span>
+          </div>
+          <div class="chart-container-canvas">
+            <canvas id="cashflowChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Tasks Checklist Pane -->
+        <div class="dashboard-pane tasks-pane">
+          <div class="pane-header">
+            <h3>Action Items</h3>
+            <span class="pane-tag" id="pendingTasksCount">2 Pending</span>
+          </div>
+          <ul class="task-checklist">
+            <li class="task-item">
+              <label class="task-checkbox-wrapper">
+                <input type="checkbox" class="task-input">
+                <span class="custom-checkbox"></span>
+                <div class="task-text">
+                  <strong>Upload Q2 expense receipts</strong>
+                  <p>Missing files for ledger reconciliation</p>
+                </div>
+              </label>
+            </li>
+            <li class="task-item">
+              <label class="task-checkbox-wrapper">
+                <input type="checkbox" class="task-input">
+                <span class="custom-checkbox"></span>
+                <div class="task-text">
+                  <strong>Approve July payroll draft</strong>
+                  <p>CPA team has prepared payroll schedules</p>
+                </div>
+              </label>
+            </li>
+            <li class="task-item completed">
+              <label class="task-checkbox-wrapper">
+                <input type="checkbox" class="task-input" checked disabled>
+                <span class="custom-checkbox"></span>
+                <div class="task-text">
+                  <strong>Sign R&D tax tax returns documents</strong>
+                  <p>Filing completed on Aug 12, 2026</p>
+                </div>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Document Vault & Messaging Grid -->
+      <div class="dashboard-grid-split" id="messages-anchor">
+        <!-- Document Vault -->
+        <div class="dashboard-pane documents-pane">
+          <div class="pane-header">
+            <h3>Recent Financial Reports</h3>
+            <a href="404.html" class="pane-action-btn" style="text-decoration: none;">View All</a>
+          </div>
+          <ul class="documents-list">
+            <li class="doc-item">
+              <span class="doc-icon">📄</span>
+              <div class="doc-details">
+                <strong>Profit & Loss Statement - July 2026</strong>
+                <p>PDF • 1.2 MB • Uploaded Aug 5, 2026</p>
+              </div>
+              <a href="#" class="doc-download-btn" onclick="event.preventDefault(); showToast('Downloading file: P&L Statement - July 2026.pdf');">⬇</a>
+            </li>
+            <li class="doc-item">
+              <span class="doc-icon">📄</span>
+              <div class="doc-details">
+                <strong>GST Compliance Return - Q1 2026</strong>
+                <p>PDF • 4.5 MB • Uploaded Jul 22, 2026</p>
+              </div>
+              <a href="#" class="doc-download-btn" onclick="event.preventDefault(); showToast('Downloading file: GST Return.pdf');">⬇</a>
+            </li>
+            <li class="doc-item">
+              <span class="doc-icon">📊</span>
+              <div class="doc-details">
+                <strong>ACME Annual Valuation projections</strong>
+                <p>XLSX • 840 KB • Uploaded Jul 10, 2026</p>
+              </div>
+              <a href="#" class="doc-download-btn" onclick="event.preventDefault(); showToast('Downloading spreadsheet: ACME Valuation.xlsx');">⬇</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Chat Pane -->
+        <div class="dashboard-pane chat-pane">
+          <div class="pane-header">
+            <h3>Advisor Messaging</h3>
+            <span class="advisor-indicator">Dinesh R. (Online)</span>
+          </div>
+          <div class="chat-messages-container" id="chatBox">
+            <div class="chat-message advisor">
+              <div class="message-bubble">
+                Hi Acme Corp team, I have reconciled your July ledger records. We only need the missing receipt for the ₹42,500 AWS transaction to finalize the close. Please upload it when you can.
+                <span class="message-time">10:24 AM</span>
+              </div>
+            </div>
+            <div class="chat-message client">
+              <div class="message-bubble">
+                Sure Dinesh, we will upload it today. The AWS receipt is in our billing portal.
+                <span class="message-time">11:15 AM</span>
+              </div>
+            </div>
+          </div>
+          <form class="chat-input-form" onsubmit="event.preventDefault(); sendMessage();">
+            <input type="text" id="chatMessageInput" placeholder="Type a message to your CPA advisor..." required>
+            <button type="submit" class="chat-send-btn">Send</button>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Custom Toast Notification System
+    const showToast = (message, type = 'success') => {
+      let container = document.getElementById('toast-container');
+      if (!container) {
+        container = document.createElement('div');
+        container.id = 'toast-container';
+        container.style.position = 'fixed';
+        container.style.bottom = '24px';
+        container.style.right = '24px';
+        container.style.zIndex = '9999';
+        container.style.display = 'flex';
+        container.style.flexDirection = 'column';
+        container.style.gap = '12px';
+        document.body.appendChild(container);
+      }
+
+      const toast = document.createElement('div');
+      toast.style.background = '#15181F';
+      toast.style.color = '#F5F3EC';
+      toast.style.padding = '14px 20px';
+      toast.style.borderRadius = '12px';
+      toast.style.boxShadow = '0 8px 30px rgba(0,0,0,0.3)';
+      toast.style.border = '1px solid rgba(255,255,255,0.08)';
+      toast.style.fontFamily = 'Plus Jakarta Sans, sans-serif';
+      toast.style.fontSize = '0.9rem';
+      toast.style.fontWeight = '600';
+      toast.style.display = 'flex';
+      toast.style.alignItems = 'center';
+      toast.style.gap = '10px';
+      toast.style.opacity = '0';
+      toast.style.transform = 'translateY(20px)';
+      toast.style.transition = 'all 0.3s cubic-bezier(0.16, 1, 0.3, 1)';
+
+      const icon = type === 'success' ? '⚡' : 'ℹ️';
+      toast.innerHTML = `<span style="color:#B4F024;">${icon}</span> <span>${message}</span>`;
+
+      container.appendChild(toast);
+      toast.offsetHeight; // trigger reflow
+      toast.style.opacity = '1';
+      toast.style.transform = 'translateY(0)';
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-20px)';
+        setTimeout(() => { toast.remove(); }, 300);
+      }, 3000);
+    };
+
+    // File Upload Handler
+    const handleFileUpload = (e) => {
+      const file = e.target.files[0];
+      if (file) {
+        showToast(`Document uploaded successfully: ${file.name}`);
+        
+        // Dynamic additions to Document Vault list
+        const docList = document.querySelector('.documents-list');
+        if (docList) {
+          const li = document.createElement('li');
+          li.className = 'doc-item';
+          const sizeStr = (file.size / 1024).toFixed(1) + ' KB';
+          li.innerHTML = `
+            <span class="doc-icon">📄</span>
+            <div class="doc-details">
+              <strong>${file.name}</strong>
+              <p>File • ${sizeStr} • Uploaded just now</p>
+            </div>
+            <a href="#" class="doc-download-btn" onclick="event.preventDefault(); showToast('Downloading file: ${file.name}');">⬇</a>
+          `;
+          docList.insertBefore(li, docList.firstChild);
+        }
+      }
+    };
+
+    // 1. Sidebar Toggling for Mobile
+    const sidebar = document.getElementById('dashboardSidebar');
+    const toggle = document.getElementById('sidebarToggle');
+    const overlay = document.getElementById('sidebarOverlay');
+
+    if (toggle && sidebar && overlay) {
+      const toggleSidebar = () => {
+        sidebar.classList.toggle('active');
+        toggle.classList.toggle('active');
+        overlay.classList.toggle('active');
+      };
+      toggle.addEventListener('click', toggleSidebar);
+      overlay.addEventListener('click', toggleSidebar);
+    }
+
+    // 2. Parse Query Parameter and Set Email ID
+    const urlParams = new URLSearchParams(window.location.search);
+    const emailParam = urlParams.get('email');
+    if (emailParam) {
+      document.getElementById('userEmailDisplay').innerText = emailParam;
+    }
+
+    // Set Current Date dynamically
+    const dateObj = new Date();
+    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    document.getElementById('currentDateDisplay').innerText = dateObj.toLocaleDateString('en-US', options);
+
+    // 3. Simulated Chat Messaging
+    const sendMessage = () => {
+      const input = document.getElementById('chatMessageInput');
+      const chatBox = document.getElementById('chatBox');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const date = new Date();
+      const timeStr = date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+      // Create message element
+      const msgDiv = document.createElement('div');
+      msgDiv.className = 'chat-message client';
+      msgDiv.innerHTML = `
+        <div class="message-bubble">
+          ${text}
+          <span class="message-time">${timeStr}</span>
+        </div>
+      `;
+      chatBox.appendChild(msgDiv);
+      input.value = '';
+      
+      // Auto scroll
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      // Simulated auto reply after 1.5 seconds
+      setTimeout(() => {
+        const replyDiv = document.createElement('div');
+        replyDiv.className = 'chat-message advisor';
+        replyDiv.innerHTML = `
+          <div class="message-bubble">
+            Understood! I'll keep an eye out for that document upload. Have a great day!
+            <span class="message-time">${new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</span>
+          </div>
+        `;
+        chatBox.appendChild(replyDiv);
+        chatBox.scrollTop = chatBox.scrollHeight;
+      }, 1500);
+    };
+
+    // 4. Render Chart.js
+    const ctx = document.getElementById('cashflowChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: ['Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug'],
+        labelsColor: '#F5F3EC',
+        datasets: [
+          {
+            label: 'Inflow (Revenue)',
+            data: [420000, 480000, 520000, 490000, 610000, 680000],
+            borderColor: '#3B82F6',
+            backgroundColor: 'rgba(59, 130, 246, 0.1)',
+            tension: 0.35,
+            fill: true
+          },
+          {
+            label: 'Outflow (Expenses)',
+            data: [360000, 340000, 390000, 350000, 370000, 350000],
+            borderColor: '#FF4D6D',
+            backgroundColor: 'rgba(255, 77, 109, 0.05)',
+            tension: 0.35,
+            fill: true
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            labels: {
+              color: '#F5F3EC',
+              font: { family: 'Plus Jakarta Sans', size: 12, weight: '600' }
+            }
+          }
+        },
+        scales: {
+          y: {
+            grid: { color: 'rgba(255, 255, 255, 0.05)' },
+            ticks: {
+              color: '#9AA2B1',
+              font: { family: 'Plus Jakarta Sans' },
+              callback: function(value) { return '₹' + (value/1000) + 'k'; }
+            }
+          },
+          x: {
+            grid: { color: 'rgba(255, 255, 255, 0.05)' },
+            ticks: {
+              color: '#9AA2B1',
+              font: { family: 'Plus Jakarta Sans' }
+            }
+          }
+        }
+      }
+    });
+
+    // 5. Track Tasks Count
+    const inputs = document.querySelectorAll('.task-input');
+    const updateTaskCount = () => {
+      const unchecked = Array.from(inputs).filter(i => !i.checked && !i.disabled).length;
+      document.getElementById('pendingTasksCount').innerText = unchecked + ' Pending';
+    };
+    inputs.forEach(input => {
+      input.addEventListener('change', (e) => {
+        const item = e.target.closest('.task-item');
+        if (e.target.checked) {
+          item.classList.add('completed');
+        } else {
+          item.classList.remove('completed');
+        }
+        updateTaskCount();
+      });
+    });
+  </script>
+</body>
+</html>

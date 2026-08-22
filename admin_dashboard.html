@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Stackly</title>
+  <meta name="description" content="Stackly internal firm management - oversee client portals, reconcile accounts, and coordinate CPA tasks.">
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-body">
+
+  <!-- Mobile Top Header Bar -->
+  <header class="dashboard-mobile-header">
+    <div class="mobile-logo">
+      <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 24px; width: auto; object-fit: contain; display: block;">
+    </div>
+    <button class="dashboard-sidebar-toggle" id="sidebarToggle" aria-label="Toggle Menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </header>
+
+  <div class="dashboard-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="dashboard-sidebar admin-sidebar" id="dashboardSidebar">
+      <div class="sidebar-top">
+        <a href="index.html" class="logo sidebar-logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 28px; width: auto; object-fit: contain; display: block;">
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <ul class="sidebar-menu">
+          <li><a href="#" class="sidebar-link active"><span class="nav-icon">📊</span> Overview</a></li>
+          <li><a href="404.html" class="sidebar-link"><span class="nav-icon">💼</span> Services</a></li>
+          <li><a href="404.html" class="sidebar-link"><span class="nav-icon">💡</span> Blog & Insights</a></li>
+          <li><a href="404.html" class="sidebar-link"><span class="nav-icon">🏢</span> About Us</a></li>
+          <li><a href="404.html" class="sidebar-link"><span class="nav-icon">📞</span> Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- System status -->
+      <div class="advisor-block" style="background: rgba(180, 240, 36, 0.03); border: 1px solid rgba(180, 240, 36, 0.1);">
+        <div class="advisor-info" style="margin-left: 0;">
+          <h4 style="color:var(--accent-green);">Database Health</h4>
+          <p>All nodes synchronized</p>
+        </div>
+        <div style="font-size:0.8rem; margin-top:0.5rem; color:#B4F024; display:flex; align-items:center; gap:0.25rem;">
+          <span class="status-dot online" style="position:static; display:inline-block; transform:none;"></span> Active Link
+        </div>
+      </div>
+
+      <!-- User Profile Card -->
+      <div class="sidebar-user-card">
+        <div class="user-avatar-placeholder" style="color:var(--accent-green);">🔑</div>
+        <div class="user-details">
+          <h4 id="userEmailDisplay">admin@stackly.com</h4>
+          <p>Administrator</p>
+        </div>
+        <a href="index.html" class="sidebar-logout-btn" title="Logout">Logout</a>
+      </div>
+    </aside>
+
+    <!-- Sidebar Overlay for Mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Dashboard Area -->
+    <main class="dashboard-main">
+      <!-- Top header bar -->
+      <div class="dashboard-topbar">
+        <div class="topbar-title-group">
+          <h1>Admin Control Center</h1>
+          <p>Stackly Partner Portal • <span id="currentDateDisplay">August 19, 2026</span></p>
+        </div>
+        
+        <div class="topbar-actions">
+          <a href="404.html" class="dashboard-action-btn primary-btn" style="display: flex; align-items: center; justify-content: center; gap: 0.25rem;">➕ Onboard Client</a>
+        </div>
+      </div>
+
+      <!-- Global Metrics Grid -->
+      <div class="metrics-grid">
+        <!-- Card 1 -->
+        <div class="metric-card">
+          <span class="metric-label">TOTAL PORTALS ACTIVE</span>
+          <div class="metric-value-row">
+            <h3>48 Clients</h3>
+            <span class="metric-trend up">+3 new</span>
+          </div>
+          <p class="metric-footnote">2 onboarding currently</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="metric-card">
+          <span class="metric-label">PENDING TASK QUEUE</span>
+          <div class="metric-value-row">
+            <h3>14 Actions</h3>
+            <span class="metric-trend down">-4 today</span>
+          </div>
+          <p class="metric-footnote">Assigned across 5 CPAs</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="metric-card">
+          <span class="metric-label">REVENUE (ARR)</span>
+          <div class="metric-value-row">
+            <h3>₹28.4M</h3>
+            <span class="metric-trend up">+12.4%</span>
+          </div>
+          <p class="metric-footnote">Refreshed on Aug 1</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="metric-card">
+          <span class="metric-label">AVG SLA RESPONSIVENESS</span>
+          <div class="metric-value-row">
+            <h3>1.8 hours</h3>
+            <span class="metric-trend up" style="color:#B4F024;">99.8%</span>
+          </div>
+          <p class="metric-footnote">Target SLA: &lt; 4 hours</p>
+        </div>
+      </div>
+
+      <!-- Client Directory Section -->
+      <div class="dashboard-pane clients-directory-pane">
+        <div class="pane-header">
+          <h3>Active Clients Portals</h3>
+          <div class="pane-search-wrapper">
+            <input type="text" id="clientSearch" placeholder="Filter clients..." onkeyup="filterClientsTable()">
+          </div>
+        </div>
+        
+        <div class="table-responsive-container">
+          <table class="dashboard-table" id="clientsTable">
+            <thead>
+              <tr>
+                <th>Client Name</th>
+                <th>Assigned Advisor</th>
+                <th>Books Reconciliation</th>
+                <th>Next Filing Deadline</th>
+                <th>Portal Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Client 1 -->
+              <tr class="client-row-item">
+                <td class="client-name-cell">
+                  <strong>Acme Corporation</strong>
+                  <p>client@acme.com</p>
+                </td>
+                <td>Dinesh R. (CPA)</td>
+                <td>
+                  <span class="status-badge warning">Missing AWS receipt</span>
+                </td>
+                <td>
+                  <strong>GST Return</strong>
+                  <p style="font-size:0.8rem; color:#9AA2B1;">Aug 25 (6 days left)</p>
+                </td>
+                <td>
+                  <div class="table-actions-row">
+                    <a href="client_dashboard.html?email=client@acme.com" class="action-link-btn view-btn">View Portal ↗</a>
+                    <button class="action-link-btn msg-btn" onclick="showToast('Conversation with client@acme.com opened');">Message</button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Client 2 -->
+              <tr class="client-row-item">
+                <td class="client-name-cell">
+                  <strong>Zeta Technology LLC</strong>
+                  <p>admin@zetatech.io</p>
+                </td>
+                <td>Sarah L. (Partner)</td>
+                <td>
+                  <span class="status-badge success">Up-to-date</span>
+                </td>
+                <td>
+                  <strong>TDS Statement</strong>
+                  <p style="font-size:0.8rem; color:#9AA2B1;">Aug 31 (12 days left)</p>
+                </td>
+                <td>
+                  <div class="table-actions-row">
+                    <a href="client_dashboard.html?email=admin@zetatech.io" class="action-link-btn view-btn">View Portal ↗</a>
+                    <button class="action-link-btn msg-btn" onclick="showToast('Conversation with admin@zetatech.io opened');">Message</button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Client 3 -->
+              <tr class="client-row-item">
+                <td class="client-name-cell">
+                  <strong>The Design Collective</strong>
+                  <p>hello@designco.design</p>
+                </td>
+                <td>Dinesh R. (CPA)</td>
+                <td>
+                  <span class="status-badge info">Payroll pending draft</span>
+                </td>
+                <td>
+                  <strong>GST Return</strong>
+                  <p style="font-size:0.8rem; color:#9AA2B1;">Aug 25 (6 days left)</p>
+                </td>
+                <td>
+                  <div class="table-actions-row">
+                    <a href="client_dashboard.html?email=hello@designco.design" class="action-link-btn view-btn">View Portal ↗</a>
+                    <button class="action-link-btn msg-btn" onclick="showToast('Conversation with hello@designco.design opened');">Message</button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Client 4 -->
+              <tr class="client-row-item">
+                <td class="client-name-cell">
+                  <strong>MediLife Laboratories</strong>
+                  <p>accounts@medilife.in</p>
+                </td>
+                <td>Sarah L. (Partner)</td>
+                <td>
+                  <span class="status-badge error">Tax docs unresolved</span>
+                </td>
+                <td>
+                  <strong>Income Tax Filing</strong>
+                  <p style="font-size:0.8rem; color:#9AA2B1;">Sep 30 (42 days left)</p>
+                </td>
+                <td>
+                  <div class="table-actions-row">
+                    <a href="client_dashboard.html?email=accounts@medilife.in" class="action-link-btn view-btn">View Portal ↗</a>
+                    <button class="action-link-btn msg-btn" onclick="showToast('Conversation with accounts@medilife.in opened');">Message</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Task Operations & Activity Split -->
+      <div class="dashboard-grid-split">
+        <!-- Active Global Task Queue -->
+        <div class="dashboard-pane tasks-pane">
+          <div class="pane-header">
+            <h3>Advisor Operational Tasks</h3>
+            <a href="404.html" class="pane-action-btn" style="text-decoration: none;">Add Task</a>
+          </div>
+          <ul class="task-checklist">
+            <li class="task-item">
+              <label class="task-checkbox-wrapper">
+                <input type="checkbox" class="task-input">
+                <span class="custom-checkbox"></span>
+                <div class="task-text">
+                  <strong>Reconcile Acme Corp July bank statements</strong>
+                  <p>Assigned to Dinesh R. • Due Aug 22</p>
+                </div>
+              </label>
+            </li>
+            <li class="task-item">
+              <label class="task-checkbox-wrapper">
+                <input type="checkbox" class="task-input">
+                <span class="custom-checkbox"></span>
+                <div class="task-text">
+                  <strong>Verify Zeta Tech R&D credits docs</strong>
+                  <p>Assigned to Sarah L. • Due Aug 24</p>
+                </div>
+              </label>
+            </li>
+            <li class="task-item completed">
+              <label class="task-checkbox-wrapper">
+                <input type="checkbox" class="task-input" checked>
+                <span class="custom-checkbox"></span>
+                <div class="task-text">
+                  <strong>Onboard MediLife Laboratories</strong>
+                  <p>Assigned to Dinesh R. • Completed Aug 18</p>
+                </div>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Global Activity Log -->
+        <div class="dashboard-pane logs-pane">
+          <div class="pane-header">
+            <h3>Partner Activity Log</h3>
+          </div>
+          <ul class="documents-list">
+            <li class="doc-item" style="border:none; padding: 0.75rem 0;">
+              <span class="doc-icon">🔐</span>
+              <div class="doc-details">
+                <strong>Acme Corp client logged in</strong>
+                <p>IP: 192.168.1.48 • Aug 19, 11:22 AM</p>
+              </div>
+            </li>
+            <li class="doc-item" style="border:none; padding: 0.75rem 0;">
+              <span class="doc-icon">📩</span>
+              <div class="doc-details">
+                <strong>Tax documents uploaded by Zeta Tech</strong>
+                <p>File: R&D_Credits_Form.pdf • Aug 19, 09:40 AM</p>
+              </div>
+            </li>
+            <li class="doc-item" style="border:none; padding: 0.75rem 0;">
+              <span class="doc-icon">💬</span>
+              <div class="doc-details">
+                <strong>CFO Call request from Acme Corp</strong>
+                <p>Assigned to Sarah L. • Aug 18, 04:15 PM</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Custom Toast Notification System
+    const showToast = (message, type = 'success') => {
+      let container = document.getElementById('toast-container');
+      if (!container) {
+        container = document.createElement('div');
+        container.id = 'toast-container';
+        container.style.position = 'fixed';
+        container.style.bottom = '24px';
+        container.style.right = '24px';
+        container.style.zIndex = '9999';
+        container.style.display = 'flex';
+        container.style.flexDirection = 'column';
+        container.style.gap = '12px';
+        document.body.appendChild(container);
+      }
+
+      const toast = document.createElement('div');
+      toast.style.background = '#15181F';
+      toast.style.color = '#F5F3EC';
+      toast.style.padding = '14px 20px';
+      toast.style.borderRadius = '12px';
+      toast.style.boxShadow = '0 8px 30px rgba(0,0,0,0.3)';
+      toast.style.border = '1px solid rgba(255,255,255,0.08)';
+      toast.style.fontFamily = 'Plus Jakarta Sans, sans-serif';
+      toast.style.fontSize = '0.9rem';
+      toast.style.fontWeight = '600';
+      toast.style.display = 'flex';
+      toast.style.alignItems = 'center';
+      toast.style.gap = '10px';
+      toast.style.opacity = '0';
+      toast.style.transform = 'translateY(20px)';
+      toast.style.transition = 'all 0.3s cubic-bezier(0.16, 1, 0.3, 1)';
+
+      const icon = type === 'success' ? '⚡' : 'ℹ️';
+      toast.innerHTML = `<span style="color:#B4F024;">${icon}</span> <span>${message}</span>`;
+
+      container.appendChild(toast);
+      toast.offsetHeight; // trigger reflow
+      toast.style.opacity = '1';
+      toast.style.transform = 'translateY(0)';
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-20px)';
+        setTimeout(() => { toast.remove(); }, 300);
+      }, 3000);
+    };
+
+    // 1. Sidebar Toggling for Mobile
+    const sidebar = document.getElementById('dashboardSidebar');
+    const toggle = document.getElementById('sidebarToggle');
+    const overlay = document.getElementById('sidebarOverlay');
+
+    if (toggle && sidebar && overlay) {
+      const toggleSidebar = () => {
+        sidebar.classList.toggle('active');
+        toggle.classList.toggle('active');
+        overlay.classList.toggle('active');
+      };
+      toggle.addEventListener('click', toggleSidebar);
+      overlay.addEventListener('click', toggleSidebar);
+    }
+
+    // 2. Parse Query Parameter and Set Email ID
+    const urlParams = new URLSearchParams(window.location.search);
+    const emailParam = urlParams.get('email');
+    if (emailParam) {
+      document.getElementById('userEmailDisplay').innerText = emailParam;
+    }
+
+    // Set Current Date dynamically
+    const dateObj = new Date();
+    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    document.getElementById('currentDateDisplay').innerText = dateObj.toLocaleDateString('en-US', options);
+
+    // 3. Filter Table Clients
+    const filterClientsTable = () => {
+      const input = document.getElementById('clientSearch');
+      const filter = input.value.toLowerCase();
+      const rows = document.querySelectorAll('.client-row-item');
+
+      rows.forEach(row => {
+        const text = row.querySelector('.client-name-cell').innerText.toLowerCase();
+        if (text.includes(filter)) {
+          row.style.display = '';
+        } else {
+          row.style.display = 'none';
+        }
+      });
+    };
+
+    // 4. Task items checkbox dynamic status
+    document.querySelectorAll('.task-input').forEach(input => {
+      input.addEventListener('change', (e) => {
+        const item = e.target.closest('.task-item');
+        if (e.target.checked) {
+          item.classList.add('completed');
+        } else {
+          item.classList.remove('completed');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

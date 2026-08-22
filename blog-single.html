@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Article | Stackly</title>
+  <meta name="description" content="Read our financial insights and strategize bookkeeping, tax prep, and CFO advisory solutions with Stackly.">
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="main-header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">
+        <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link active">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+                <div class="nav-actions">
+          <a href="login.html" class="nav-btn">Login ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Single Blog Layout -->
+  <main class="blog-single-container" style="padding-top: 130px; background-color: var(--bg-primary); min-height: 100vh;">
+    <div class="section-container" style="max-width: 800px; padding: 2rem 1.5rem 5rem 1.5rem;">
+      
+      <!-- Breadcrumb & Tags -->
+      <div class="blog-single-meta" style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem; font-size: 0.85rem; font-weight: 800; letter-spacing: 0.05em;">
+        <span id="articleCategory" style="color: #8B5CF6; text-transform: uppercase;">CFO INSIGHTS</span>
+        <span style="color: var(--text-secondary); opacity: 0.5;">•</span>
+        <span id="articleDate" style="color: var(--text-secondary);">Aug 12, 2026</span>
+        <span style="color: var(--text-secondary); opacity: 0.5;">•</span>
+        <span id="articleReadTime" style="color: var(--text-secondary);">9 min read</span>
+      </div>
+
+      <!-- Heading Title -->
+      <h1 id="articleTitle" style="font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; color: var(--text-primary); margin-bottom: 2rem;">
+        The CFO’s Guide to Building a More Resilient Business
+      </h1>
+
+      <!-- Author Bio Row -->
+      <div class="blog-author-row" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem;">
+        <img id="authorAvatar" src="assets/author_priya.webp" alt="Author Avatar" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border-color);">
+        <div>
+          <h4 id="authorName" style="font-weight: 700; color: var(--text-primary); font-size: 0.95rem; margin-bottom: 0.15rem;">Priya Nandan</h4>
+          <p id="authorRole" style="font-size: 0.8rem; color: var(--text-secondary); font-weight: 500;">Head of CFO Advisory, Stackly</p>
+        </div>
+      </div>
+
+      <!-- Main Feature Image -->
+      <div class="blog-single-image-wrapper" style="border-radius: 20px; overflow: hidden; margin-bottom: 3.5rem; border: 1px solid var(--border-color); box-shadow: 0 10px 30px rgba(0,0,0,0.02);">
+        <img id="articleImage" src="assets/blog_featured.webp" alt="Featured Article Image" style="width: 100%; height: auto; display: block; object-fit: cover; max-height: 480px;">
+      </div>
+
+      <!-- Dynamic Article Body content -->
+      <div id="articleContent" style="font-size: 1.05rem; line-height: 1.75; color: var(--text-primary); display: flex; flex-direction: column; gap: 1.75rem;">
+        <!-- Dynamic content goes here -->
+      </div>
+
+      <!-- Centered CTA Resilience Box -->
+      <div class="blog-cta-box" style="margin-top: 5rem; text-align: center; background-color: var(--bg-secondary); border: 1px solid var(--border-color); padding: 3.5rem 2rem; border-radius: 24px; box-shadow: 0 8px 30px rgba(0,0,0,0.01);">
+        <h3 style="font-size: 1.7rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.75rem;">Want a resilience review for your business?</h3>
+        <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto 2.2rem auto; font-size: 0.95rem; line-height: 1.5;">
+          Stackly's CFO Advisory team can help you build the visibility and buffers that matter.
+        </p>
+        <a href="contact.html" class="btn btn-dark" style="display: inline-block; padding: 0.9rem 2.2rem; border-radius: 100px; font-weight: 700; font-size: 0.95rem; background-color: var(--bg-dark); color: var(--text-light); text-decoration: none; transition: all 0.3s ease;">Talk to Stackly ↗</a>
+      </div>
+
+      <!-- Related Reading Section -->
+      <div style="margin-top: 6rem; border-top: 1px solid var(--border-color); padding-top: 4rem;">
+        <span class="contact-block-subtitle" style="color: var(--text-secondary); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; display: block; margin-bottom: 0.5rem; text-transform: uppercase;">RELATED READING</span>
+        <h2 style="font-size: 1.8rem; font-weight: 800; color: var(--text-primary); margin-bottom: 2.5rem;">More Insights from Stackly</h2>
+        
+        <!-- Grid of 3 related articles -->
+        <div id="relatedGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem;">
+          <!-- Related Reading cards go here -->
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer" id="contact">
+    <div class="footer-container">
+      <!-- Column 1: Logo & Info -->
+      <div class="footer-col col-info">
+        <a href="index.html" class="logo footer-logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+        </a>
+        <p class="footer-about-text">
+          Accounting intelligence for businesses that want to move forward.
+        </p>
+      </div>
+
+      <!-- Column 2: Services -->
+      <div class="footer-col">
+        <h4 class="footer-heading">services</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="blog.html">Insights Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Info</h4>
+        <address class="footer-contact">
+          <p>Email: <a href="mailto:hello@stackly.com">hello@stackly.com</a></p>
+          <p>Phone: +91 (000) 000-0000</p>
+          <p>Address: Stackly Salem Office, Salem, Tamil Nadu, India</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Services LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+  <script src="animations.js"></script>
+
+  <!-- Database & Binding Script -->
+  <script>
+    // Database of blog posts matching blog.html cards exactly
+    const articlesDb = {
+      "resilient-business": {
+        category: "CFO Insights",
+        date: "Aug 12, 2026",
+        readTime: "9 min read",
+        title: "The CFO’s Guide to Building a More Resilient Business",
+        image: "assets/blog_featured.webp",
+        author: {
+          name: "Priya Nandan",
+          role: "Head of CFO Advisory, Stackly",
+          avatar: "assets/author_priya.webp"
+        },
+        stats: [
+          { num: "3.2x", label: "FASTER RECOVERY WITH A MODELED BUFFER" },
+          { num: "67%", label: "OF BUSINESSES UNDERESTIMATE FIXED COSTS" },
+          { num: "14 days", label: "AVERAGE LOAD TIME GAINED WITH LIVE DASHBOARDS" }
+        ],
+        insight: "Clients who run quarterly stress tests identify cash-flow risk an average of two full quarters before it becomes urgent — enough time to renegotiate terms, adjust spend, or raise capital on their own timeline.",
+        content: [
+          { type: "p", value: "Every downturn produces the same two kinds of businesses: the ones that treated resilience as a line item, and the ones that treated it as a discipline. The difference rarely shows up in the good years. It shows up the moment revenue slows, a key customer delays payment, or financing tightens — and by then, it’s too late to build the systems that would have made the difference." },
+          { type: "p", value: "Resilience isn’t a forecast. It’s a set of financial habits a business builds well before it needs them, so that when conditions change, the response is a plan rather than a scramble." },
+          { type: "h3", value: "Start with real-time visibility" },
+          { type: "p", value: "A business that only understands its position at month-end is always making decisions on stale information. The CFOs we work with treat live financial visibility as non-negotiable — cash position, burn, and runway should be answerable in a single glance, not a week-long reconciliation project." },
+          { type: "blockquote", value: "The businesses that recover fastest are the ones that saw the shift coming three months earlier than everyone else." },
+          { type: "h3", value: "Build a runway buffer that's actually usable" },
+          { type: "p", value: "Most businesses have some cash buffer. Fewer have modeled exactly when they'd draw on it, what it would fund, and what triggers the decision. A buffer without a usage plan tends to get spent reactively — and often too late to matter." },
+          { type: "stats" },
+          { type: "h3", value: "Stress-test before you need to" },
+          { type: "p", value: "Scenario planning shouldn't be reserved for board decks. Running a downside case — a 20% revenue drop, a late enterprise payment, a financing delay — on a recurring basis surfaces the weak points in a business's financial structure while there's still time to fix them." },
+          { type: "insight" },
+          { type: "h3", value: "Make the finance function a partner, not a scorekeeper" },
+          { type: "p", value: "Resilient businesses treat their financial team as a strategic input to decisions, not a rear-view report. That shift changes what gets built: forward-looking models instead of historical statements, and a finance function equipped to answer \"what if\" as fast as leadership can ask it." },
+          { type: "p", value: "None of this requires a large finance team. It requires the right systems, a disciplined cadence, and a partner who treats your numbers as a tool for decisions — not just a compliance requirement." }
+        ]
+      },
+      "five-tax-moves": {
+        category: "Tax",
+        date: "Aug 8, 2026",
+        readTime: "6 min read",
+        title: "Five Tax Moves Growing Businesses Miss Before Year-End",
+        image: "assets/blog_tax.webp",
+        author: {
+          name: "Marcus Vance, CPA",
+          role: "Head of Tax Operations, Stackly",
+          avatar: "assets/author_priya.webp"
+        },
+        stats: [
+          { num: "$45k", label: "AVERAGE ANNUAL TAX DEDUCTION SECURED" },
+          { num: "82%", label: "OF ELIGIBLE R&D CREDITS FORFEITED ANNUALLY" },
+          { num: "3.5x", label: "INCREASE IN COMPLIANCE AUDIT SAFETY" }
+        ],
+        insight: "Waiting until Q1 to start discussing tax compliance removes over 80% of eligible planning adjustments. Implementing early structures yields major cash payouts before tax books close.",
+        content: [
+          { type: "p", value: "Year-end tax planning is rarely about finding a single loop-hole in December. Instead, it is about implementing a structured checklist of elections, credits, and asset timings that founders quietly miss." },
+          { type: "p", value: "For growing businesses, tax strategy represents an immediate cash-preservation tool. By taking proactive measures before the calendar turns, you can retain critical runway to fund your next operational milestones." },
+          { type: "h3", value: "1. Lock in the R&D Tax Credit" },
+          { type: "p", value: "Many early-stage startups don't realize they can offset their payroll tax liability using the Federal R&D tax credit, even if they aren't yet profitable. If you are developing new software, algorithms, or physical products, you likely qualify for substantial savings." },
+          { type: "blockquote", value: "Startups can offset up to $250,000 in payroll taxes annually using R&D allocations, transforming tax filings into operating capital." },
+          { type: "h3", value: "2. Optimize Accrual vs. Cash Accounting Options" },
+          { type: "p", value: "Choosing the correct tax accounting method can have a massive impact on when you recognize income and deduct expenses. We evaluate each client's specific cash flow patterns to recommend the optimal legal choice before December 31st." },
+          { type: "stats" },
+          { type: "h3", value: "3. Accelerate Depreciation with Section 179" },
+          { type: "p", value: "If you purchased hardware, servers, or office equipment this year, Section 179 allows you to deduct the full purchase price in the current tax year rather than depreciating it over several years." },
+          { type: "insight" },
+          { type: "h3", value: "4. Establish a Clear Deferral Strategy" },
+          { type: "p", value: "Accelerating deductible expenses and deferring billing where appropriate can shift taxable income into a lower-bracket year, giving your business additional working capital during critical growth milestones." }
+        ]
+      },
+      "monthly-close": {
+        category: "Accounting",
+        date: "Jul 29, 2026",
+        readTime: "9 min read",
+        title: "Why Your Monthly Close Shouldn't Take Three Weeks",
+        image: "assets/blog_accounting.webp",
+        author: {
+          name: "Sarah Jenkins",
+          role: "Director of Accounting Solutions, Stackly",
+          avatar: "assets/author_priya.webp"
+        },
+        stats: [
+          { num: "5 days", label: "IDEAL MONTHLY CLOSE TARGET DURATION" },
+          { num: "92%", label: "OF STATEMENTS CONTAIN RESOLVED VARIANCES" },
+          { num: "2.8x", label: "ACCELERATED BOARD DECISION CYCLES" }
+        ],
+        insight: "A sluggish close process is a symptom of disjointed systems. When books take 21 days to reconcile, executives spend the next month looking backwards instead of adjusting runway dynamically.",
+        content: [
+          { type: "p", value: "Waiting three weeks after month-end to see financial statements leaves the leadership team operating in the dark. Running a business off month-old data means you're driving using only the rearview mirror." },
+          { type: "p", value: "A modern close process isn't just about speed; it's about accuracy, data integration, and building repeatable automation that frees up CPA teams for strategic advisory tasks." },
+          { type: "h3", value: "The Bottlenecks of Traditional Bookkeeping" },
+          { type: "p", value: "Reconciliations, manual bank feeds, paper receipts, and multi-layered approvals are typical culprits that stall bookkeeping. When files are isolated in spreadsheets, team hours get wasted resolving simple discrepancies." },
+          { type: "blockquote", value: "The standard for modern accounting firms is a 5-day close. Any longer represents operational drag." },
+          { type: "h3", value: "Automating Transaction Matching" },
+          { type: "p", value: "Connecting real-time bank APIs directly into ERP pipelines eliminates ledger errors and automates over 85% of categorization tasks. Human oversight is reserved only for edge cases and exceptions." },
+          { type: "stats" },
+          { type: "h3", value: "Continuous Reconciliation Cadence" },
+          { type: "p", value: "Instead of waiting for the first of the month to begin accounting, modern companies practice weekly reconciliations. This breaks up the load and exposes errors when details are fresh." },
+          { type: "insight" }
+        ]
+      },
+      "investors-financials": {
+        category: "CFO Insights",
+        date: "Jul 21, 2026",
+        readTime: "8 min read",
+        title: "What Investors Actually Look for in Your Financials",
+        image: "assets/blog_coins.webp",
+        author: {
+          name: "Priya Nandan",
+          role: "Head of CFO Advisory, Stackly",
+          avatar: "assets/author_priya.webp"
+        },
+        stats: [
+          { num: "100%", label: "OF SERIES A VCs DEMAND ACCRUAL STATEMENTS" },
+          { num: "4.2x", label: "HIGHER DILIGENCE COMPLETION SPEED" },
+          { num: "15%", label: "TYPICAL REDUCTION IN VALUATION DISCOUNT" }
+        ],
+        insight: "Investors search for consistency. Discrepancies between billing data and tax returns are the number one cause of diligence delays, creating trust barriers that stall or tank deals.",
+        content: [
+          { type: "p", value: "When fundraising, your financials represent the scoreboard. Investors look past pitch decks and scan balance sheets, cohort tables, and unit economics to find the reality behind the projections." },
+          { type: "p", value: "Clean, investor-ready financials speak volumes about team operations. They signal that management understands unit dynamics and treats capital with strategic care." },
+          { type: "h3", value: "The Diligence Checklist: Accrual is King" },
+          { type: "p", value: "Most early-stage firms run cash accounting. But VCs look for GAAP-compliant accrual statements. Accrual aligns revenues with associated costs, revealing true margins and runway health." },
+          { type: "blockquote", value: "Accrual bookkeeping is the baseline requirement for institution-backed rounds. Starting early saves months of restatements." },
+          { type: "h3", value: "Cohort Analysis and CAC/LTV Validity" },
+          { type: "p", value: "Investors dig deep into customer metrics. They check how churn impacts gross margins, and if customer acquisition spend aligns with cash payback cycles." },
+          { type: "stats" },
+          { type: "h3", value: "Realistic Scenario Planning" },
+          { type: "p", value: "A single upside projection looks amateurish. Investors want to see upside, base, and downside scenarios. This proves leadership is prepared for shifting markets." },
+          { type: "insight" }
+        ]
+      },
+      "cost-of-scaling": {
+        category: "Business Strategy",
+        date: "Jul 16, 2026",
+        readTime: "7 min read",
+        title: "The Real Cost of Scaling Without a Financial System",
+        image: "assets/blog_whiteboard.webp",
+        author: {
+          name: "Priya Nandan",
+          role: "Head of CFO Advisory, Stackly",
+          avatar: "assets/author_priya.webp"
+        },
+        stats: [
+          { num: "28%", label: "AVERAGE ADMINISTRATIVE BUDGET LEAKAGE" },
+          { num: "3.2x", label: "INCREASE IN ACCOUNTING RESTATEMENT RISK" },
+          { num: "450h", label: "SAVED ANNUALLY BY INTEGRATED PIPELINES" }
+        ],
+        insight: "Scaling a business without establishing unified financial workflows is like building a skyscraper on sand. The cracks show the moment transaction volume doubles, leading to critical budget leaks.",
+        content: [
+          { type: "p", value: "In early stages, founders manage bills manually. But as billing transactions scale, manual entry leads to leakage, duplicate vendor payments, and missing expenses." },
+          { type: "p", value: "Establishing a unified system before scaling operations protects margins and ensures executive decisions are backed by reliable data." },
+          { type: "h3", value: "The Breaking Point of Manual Spreadsheets" },
+          { type: "p", value: "Spreadsheets work fine with 10 employees. With 50, they become version-control nightmares. A single input mistake can throw off runway calculations by hundreds of thousands of dollars." },
+          { type: "blockquote", value: "Relying on spreadsheets for scaling operations creates blindspots that cost businesses an average of 15% in administrative overhead." },
+          { type: "h3", value: "Integrating Billing, Payroll, and Ledger Systems" },
+          { type: "p", value: "A true system binds operational tools. When billing, payroll, and the bank talk directly to ledger, data matches instantly, making close cycles frictionless." },
+          { type: "stats" },
+          { type: "insight" }
+        ]
+      },
+      "healthcare-compliance": {
+        category: "Industry Trends",
+        date: "Jul 3, 2026",
+        readTime: "8 min read",
+        title: "How Healthcare Businesses Are Rethinking Compliance Costs",
+        image: "assets/blog_stethoscope.webp",
+        author: {
+          name: "Sarah Jenkins",
+          role: "Director of Accounting Solutions, Stackly",
+          avatar: "assets/author_priya.webp"
+        },
+        stats: [
+          { num: "40%", label: "INCREASE IN HEALTHCARE REGULATION AUDITS" },
+          { num: "2.5x", label: "SAVINGS ON AUTO-DOCUMENTATION TOOLS" },
+          { num: "99.8%", label: "ACCURACY RATE FOR HIPAA BILLING CODES" }
+        ],
+        insight: "Compliance in healthcare isn't just a legal duty; it's a financial foundation. Modern operators leverage software integration to turn compliance from a cost sink into a defensive margin asset.",
+        content: [
+          { type: "p", value: "Healthcare operators navigate one of the most regulated industries. Changing laws, strict billing codes, and HIPAA rules make compliance a complex administrative challenge." },
+          { type: "p", value: "Instead of treating compliance as an isolated cost center, forward-looking healthcare businesses utilize integrated bookkeeping to streamline reporting audits." },
+          { type: "h3", value: "Automating HIPAA-Compliant Invoicing" },
+          { type: "p", value: "Manual record-keeping in healthcare leads to billing leakage and claims rejections. Automated medical billing paths protect client data while matching insurance claims with precision." },
+          { type: "blockquote", value: "Automating claims and billing records cuts administrative close cycles by 40% while preventing costly HIPAA billing violations." },
+          { type: "stats" },
+          { type: "insight" }
+        ]
+      },
+      "payroll-mistakes": {
+        category: "Accounting",
+        date: "Jun 28, 2026",
+        readTime: "5 min read",
+        title: "Payroll Compliance Mistakes That Trigger Audits",
+        image: "assets/blog_payroll.webp",
+        author: {
+          name: "Marcus Vance, CPA",
+          role: "Head of Tax Operations, Stackly",
+          avatar: "assets/author_priya.webp"
+        },
+        stats: [
+          { num: "94%", label: "OF STATE AUDITS TRIGGERED BY CLASSIFICATION" },
+          { num: "$12k", label: "AVERAGE STATUTORY COMPLIANCE PENALTY" },
+          { num: "100%", label: "COMPLIANCE WITH DIGITAL AUDIT TRAILS" }
+        ],
+        insight: "Auditors check contractor classifications first. Mistaking full-time staff for contractors is the fastest way to trigger a full IRS audit, resulting in back taxes, interest, and severe penalties.",
+        content: [
+          { type: "p", value: "Payroll represents a company's largest recurring outflow. It is also the area most tightly watched by federal and state tax regulators." },
+          { type: "p", value: "A single misstep in contractor classification or payroll tax filings can trigger audits that disrupt operations and drain capital reserves." },
+          { type: "h3", value: "The Contractor vs. Employee Trap" },
+          { type: "p", value: "Defining contractor status involves strict criteria regarding behavioral control, financial terms, and relationship type. Misclassifying core staff to save benefits backfires when tax authorities examine documentation." },
+          { type: "blockquote", value: "Auditors utilize centralized data scans. Clear, defensible contracts are your only shield against statutory reassessments." },
+          { type: "stats" },
+          { type: "insight" }
+        ]
+      }
+    };
+
+    // Helper to get URL query parameter
+    function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+
+    // Initialize Page Content
+    function initArticle() {
+      // Default to resilient-business if parameter is missing or invalid
+      let articleId = getQueryParam("id");
+      if (!articleId || !articlesDb[articleId]) {
+        articleId = "resilient-business";
+      }
+
+      const article = articlesDb[articleId];
+
+      // Bind basic meta
+      document.getElementById("articleCategory").innerText = article.category;
+      document.getElementById("articleDate").innerText = article.date;
+      document.getElementById("articleReadTime").innerText = article.readTime;
+      document.getElementById("articleTitle").innerText = article.title;
+      document.title = `${article.title} | Stackly Blog`;
+
+      // Bind author
+      document.getElementById("authorAvatar").src = article.author.avatar;
+      document.getElementById("authorName").innerText = article.author.name;
+      document.getElementById("authorRole").innerText = article.author.role;
+
+      // Bind image
+      document.getElementById("articleImage").src = article.image;
+      document.getElementById("articleImage").alt = article.title;
+
+      // Render Content Blocks
+      const contentContainer = document.getElementById("articleContent");
+      contentContainer.innerHTML = ""; // Clear fallback
+
+      article.content.forEach(block => {
+        if (block.type === "p") {
+          const p = document.createElement("p");
+          p.innerText = block.value;
+          contentContainer.appendChild(p);
+        } 
+        else if (block.type === "h3") {
+          const h3 = document.createElement("h3");
+          h3.innerText = block.value;
+          h3.style.fontSize = "1.5rem";
+          h3.style.fontWeight = "800";
+          h3.style.marginTop = "2rem";
+          h3.style.color = "var(--text-primary)";
+          h3.style.letterSpacing = "-0.015em";
+          contentContainer.appendChild(h3);
+        } 
+        else if (block.type === "blockquote") {
+          const div = document.createElement("div");
+          div.className = "blog-blockquote";
+          div.style.borderLeft = "4px solid var(--accent-green)";
+          div.style.padding = "0.5rem 0 0.5rem 1.5rem";
+          div.style.fontSize = "1.25rem";
+          div.style.fontWeight = "700";
+          div.style.color = "var(--text-primary)";
+          div.style.lineHeight = "1.4";
+          div.style.margin = "2rem 0";
+          div.style.fontStyle = "italic";
+          div.innerText = block.value;
+          contentContainer.appendChild(div);
+        } 
+        else if (block.type === "stats") {
+          // Render Stats Row
+          const statsDiv = document.createElement("div");
+          statsDiv.className = "blog-single-stats";
+          statsDiv.style.display = "grid";
+          statsDiv.style.gridTemplateColumns = "repeat(3, 1fr)";
+          statsDiv.style.backgroundColor = "var(--bg-secondary)";
+          statsDiv.style.border = "1px solid var(--border-color)";
+          statsDiv.style.borderRadius = "12px";
+          statsDiv.style.margin = "2.5rem 0";
+          statsDiv.style.overflow = "hidden";
+
+          article.stats.forEach((stat, idx) => {
+            const statCol = document.createElement("div");
+            statCol.style.padding = "2rem 1.5rem";
+            statCol.style.textAlign = "center";
+            if (idx < 2) {
+              statCol.style.borderRight = "1px solid var(--border-color)";
+            }
+
+            const numSpan = document.createElement("span");
+            numSpan.innerText = stat.num;
+            numSpan.style.fontSize = "clamp(1.5rem, 3vw, 2.2rem)";
+            numSpan.style.fontWeight = "800";
+            numSpan.style.color = "#3B82F6";
+            numSpan.style.display = "block";
+            numSpan.style.marginBottom = "0.5rem";
+            numSpan.style.lineHeight = "1";
+
+            const labelSpan = document.createElement("span");
+            labelSpan.innerText = stat.label;
+            labelSpan.style.fontSize = "0.7rem";
+            labelSpan.style.fontWeight = "700";
+            labelSpan.style.color = "var(--text-secondary)";
+            labelSpan.style.textTransform = "uppercase";
+            labelSpan.style.letterSpacing = "0.05em";
+            labelSpan.style.display = "block";
+            labelSpan.style.lineHeight = "1.3";
+
+            statCol.appendChild(numSpan);
+            statCol.appendChild(labelSpan);
+            statsDiv.appendChild(statCol);
+          });
+          contentContainer.appendChild(statsDiv);
+        } 
+        else if (block.type === "insight") {
+          // Render Insight Card
+          const insightDiv = document.createElement("div");
+          insightDiv.className = "blog-single-insight";
+          insightDiv.style.backgroundColor = "var(--bg-dark)";
+          insightDiv.style.padding = "2.5rem";
+          insightDiv.style.borderRadius = "20px";
+          insightDiv.style.color = "var(--text-light)";
+          insightDiv.style.margin = "2.5rem 0";
+
+          const tagline = document.createElement("span");
+          tagline.innerText = "STACKLY INSIGHT";
+          tagline.style.color = "var(--accent-green)";
+          tagline.style.fontSize = "0.75rem";
+          tagline.style.fontWeight = "800";
+          tagline.style.letterSpacing = "0.15em";
+          tagline.style.display = "block";
+          tagline.style.marginBottom = "0.75rem";
+
+          const text = document.createElement("p");
+          text.innerText = article.insight;
+          text.style.color = "var(--text-light-muted)";
+          text.style.fontSize = "0.95rem";
+          text.style.lineHeight = "1.6";
+          text.style.margin = "0";
+
+          insightDiv.appendChild(tagline);
+          insightDiv.appendChild(text);
+          contentContainer.appendChild(insightDiv);
+        }
+      });
+
+      // Render Related Readings
+      renderRelated(articleId);
+    }
+
+    // Render Related Readings (excluding the active one)
+    function renderRelated(activeId) {
+      const relatedGrid = document.getElementById("relatedGrid");
+      relatedGrid.innerHTML = "";
+
+      // Gather keys excluding activeId
+      const keys = Object.keys(articlesDb).filter(key => key !== activeId);
+      
+      // Select first 3
+      const selectedKeys = keys.slice(0, 3);
+
+      selectedKeys.forEach(key => {
+        const item = articlesDb[key];
+
+        const card = document.createElement("a");
+        card.href = `blog-single.html?id=${key}`;
+        card.className = "related-card";
+        card.style.display = "flex";
+        card.style.flexDirection = "column";
+        card.style.gap = "1rem";
+        card.style.textDecoration = "none";
+        card.style.color = "inherit";
+        card.style.transition = "transform 0.3s ease";
+        
+        card.addEventListener("mouseenter", () => {
+          card.style.transform = "translateY(-4px)";
+        });
+        card.addEventListener("mouseleave", () => {
+          card.style.transform = "translateY(0)";
+        });
+
+        // Image wrapper
+        const imgWrapper = document.createElement("div");
+        imgWrapper.style.borderRadius = "14px";
+        imgWrapper.style.overflow = "hidden";
+        imgWrapper.style.aspectRatio = "16/10";
+        imgWrapper.style.border = "1px solid var(--border-color)";
+
+        const img = document.createElement("img");
+        img.src = item.image;
+        img.alt = item.title;
+        img.style.width = "100%";
+        img.style.height = "100%";
+        img.style.objectFit = "cover";
+
+        imgWrapper.appendChild(img);
+
+        // Meta info
+        const metaDiv = document.createElement("div");
+        metaDiv.style.fontSize = "0.75rem";
+        metaDiv.style.fontWeight = "800";
+        metaDiv.style.letterSpacing = "0.05em";
+        metaDiv.style.color = "#8B5CF6";
+        metaDiv.style.textTransform = "uppercase";
+        metaDiv.style.marginTop = "0.25rem";
+        metaDiv.innerText = item.category;
+
+        // Title
+        const title = document.createElement("h3");
+        title.innerText = item.title;
+        title.style.fontSize = "0.95rem";
+        title.style.fontWeight = "800";
+        title.style.lineHeight = "1.35";
+        title.style.color = "var(--text-primary)";
+        title.style.margin = "0";
+
+        card.appendChild(imgWrapper);
+        card.appendChild(metaDiv);
+        card.appendChild(title);
+        relatedGrid.appendChild(card);
+      });
+    }
+
+    // Run on load
+    window.addEventListener("DOMContentLoaded", initArticle);
+  </script>
+</body>
+</html>

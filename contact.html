@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Stackly</title>
+  <meta name="description" content="Reach out to Stackly's financial team. Submit an inquiry for bookkeeping, corporate tax preparation, and CFO advisory setup.">
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="main-header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">
+        <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+                <div class="nav-actions">
+          <a href="login.html" class="nav-btn">Login ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Subpage Hero Banner -->
+  <section class="subpage-hero contact-hero">
+    <div class="subpage-hero-overlay"></div>
+    <div class="subpage-hero-content">
+      <span class="overhead-tag">— STACKLY · CONTACT</span>
+      <h1 class="subpage-title">Let’s Make Your Numbers Work Harder.</h1>
+      <p class="subpage-desc">Tell Stackly where your business is today. We'll help you understand where it can go next.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form & Details Section -->
+  <section class="contact-section">
+    <div class="section-container" style="padding-top: 2rem;">
+      <div class="contact-details-grid">
+        <!-- Left Column: Details & Form -->
+        <div class="contact-left-col">
+          <div class="contact-info-block">
+            <span class="contact-block-subtitle">EMAIL</span>
+            <div class="contact-large-text">
+              <a href="mailto:hello@stackly.com">hello@stackly.com</a>
+            </div>
+            
+            <span class="contact-block-subtitle">PHONE</span>
+            <div class="contact-large-text">+1 (000) 000-0000</div>
+            
+            <table class="contact-info-table">
+              <tr>
+                <td class="label-cell">Hours</td>
+                <td class="val-cell">Mon–Fri · 9:00–18:00</td>
+              </tr>
+              <tr>
+                <td class="label-cell">Response time</td>
+                <td class="val-cell">Within 1 business day</td>
+              </tr>
+              <tr>
+                <td class="label-cell">New clients</td>
+                <td class="val-cell">Currently onboarding</td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- Embedded Form as requested by user -->
+          <div class="contact-form-wrapper" style="padding: 2.5rem; border-radius: 20px; background-color: var(--bg-secondary); border: 1px solid var(--border-color); margin-top: 2rem;">
+            <h3 class="form-title" style="margin-bottom: 1.5rem; font-size: 1.4rem;">Send a Message</h3>
+            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="text" id="firstName" class="form-input" placeholder=" " required>
+                  <label for="firstName" class="form-label">First Name</label>
+                </div>
+                <div class="form-group">
+                  <input type="text" id="lastName" class="form-input" placeholder=" " required>
+                  <label for="lastName" class="form-label">Last Name</label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <input type="email" id="email" class="form-input" placeholder=" " required>
+                <label for="email" class="form-label">Work Email</label>
+              </div>
+
+              <div class="form-group">
+                <input type="text" id="company" class="form-input" placeholder=" ">
+                <label for="company" class="form-label">Company Name</label>
+              </div>
+
+              <div class="form-group">
+                <textarea id="message" class="form-textarea" placeholder=" " required style="min-height: 120px;"></textarea>
+                <label for="message" class="form-label">Tell us about your accounting needs...</label>
+              </div>
+
+              <button type="submit" class="btn btn-dark" style="padding: 0.9rem 1.8rem; border-radius: 12px; font-weight: 700; width: 100%; cursor: pointer;">Submit Inquiry</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right Column: Headquarters & Map -->
+        <div class="contact-right-col">
+          <span class="contact-block-subtitle">HEADQUARTERS</span>
+          <p style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1.5rem; font-weight: 500;">
+            Evolve Studio, 4th Floor, Khata No 10, Begur - Koppa Road, in front of SNN Raj Serenity, Suraksha Nagar, Yelenahalli, Begur, Bengaluru, Karnataka 560068
+          </p>
+          
+          <!-- Styled Map Section -->
+          <div class="contact-map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.764426543164!2d77.6253457!3d12.858485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1501d5dfcd79%3A0xe9f7fb0f9a2de90c!2sEvolve%20Studio!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer" id="contact">
+    <div class="footer-container">
+      <!-- Column 1: Logo & Info -->
+      <div class="footer-col col-info">
+        <a href="index.html" class="logo footer-logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+        </a>
+        <p class="footer-about-text">
+          Providing top-notch accounting, tax compliance, and strategic CFO advisory services. We scale with your growth.
+        </p>
+      </div>
+
+      <!-- Column 2: Services -->
+      <div class="footer-col">
+        <h4 class="footer-heading">services</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="blog.html">Insights Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Info</h4>
+        <address class="footer-contact">
+          <p>Email: <a href="mailto:hello@stackly.com">hello@stackly.com</a></p>
+          <p>Phone: +91 (000) 000-0000</p>
+          <p>Address: Stackly Salem Office, Salem, Tamil Nadu, India</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Services LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>

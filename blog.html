@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog & Insights | Stackly</title>
+  <meta name="description" content="Discover key financial strategies, taxation updates, and accounting advice to help guide your business operations.">
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="main-header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">
+        <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link active">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+                <div class="nav-actions">
+          <a href="login.html" class="nav-btn">Login ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Subpage Hero Banner -->
+  <section class="subpage-hero blog-hero">
+    <div class="subpage-hero-overlay"></div>
+    <div class="subpage-hero-content">
+      <span class="overhead-tag" style="color: var(--accent-green)">FINANCIAL INTELLIGENCE</span>
+      <h1 class="subpage-title">Ideas for Smarter Business Decisions.</h1>
+    </div>
+
+  </section>
+
+  <!-- Featured Blog Post Section -->
+  <section class="blog-featured-section">
+    <div class="section-container">
+      <div class="featured-post-container" id="featuredPost" data-category="cfo">
+        <div class="featured-content-col">
+          <span class="featured-tag">FEATURED - CFO INSIGHTS</span>
+          <h2 class="featured-title">The CFO's Guide to Building a More Resilient Business</h2>
+          <div class="featured-meta">
+            <span>Aug 12, 2026</span>
+            <span class="meta-separator">•</span>
+            <span>9 min read</span>
+          </div>
+          <p class="featured-excerpt">What separates businesses that weather a downturn from those that don't — and the financial disciplines every CFO should have in place before they need them.</p>
+          <a href="blog-single.html?id=resilient-business" class="featured-read-btn">Read the article <span class="arrow">→</span></a>
+        </div>
+        <div class="featured-image-col">
+          <div class="featured-image-wrapper">
+            <img src="assets/blog_featured.webp" alt="Featured Resilience Planning" class="featured-image" loading="lazy">
+            <div class="featured-image-label">FEATURED - RESILIENCE PLANNING</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- Blog Categories / Topics Grid -->
+  <section class="blog-categories-section">
+    <div class="section-container" style="padding-bottom: 0; padding-top: 3rem;">
+      <span class="overhead-tag">— EXCELLENCE SEGMENTS</span>
+      <h2 class="section-title" style="margin-bottom: 2rem;">Browse by Financial Topic</h2>
+      <div class="topics-pills-row">
+        <a href="#" class="topic-pill-card" onclick="event.preventDefault(); filterBlog('all')">
+          <span class="topic-icon">📊</span>
+          <span class="topic-title">All Insights</span>
+        </a>
+        <a href="#" class="topic-pill-card" onclick="event.preventDefault(); filterBlog('tax')">
+          <span class="topic-icon">🏢</span>
+          <span class="topic-title">Corporate Taxation</span>
+        </a>
+        <a href="#" class="topic-pill-card" onclick="event.preventDefault(); filterBlog('cfo')">
+          <span class="topic-icon">📈</span>
+          <span class="topic-title">CFO Insights</span>
+        </a>
+        <a href="#" class="topic-pill-card" onclick="event.preventDefault(); filterBlog('accounting')">
+          <span class="topic-icon">🔐</span>
+          <span class="topic-title">Accounting & Audits</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Cards Grid Section -->
+  <section class="blog-grid-section">
+    <div class="section-container" style="padding-top: 2rem;">
+      <div class="blog-grid" id="blogGrid">
+        <!-- Card 1 -->
+        <div class="blog-card" data-category="tax">
+          <div class="blog-img-wrapper">
+            <img src="assets/blog_tax.webp" alt="Five Tax Moves" class="blog-img" loading="lazy">
+            <div class="blog-img-label">TAX PLANNING</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">TAX</span>
+              <span class="blog-dot">•</span>
+              <span>Aug 8, 2026</span>
+              <span class="blog-dot">•</span>
+              <span>6 min read</span>
+            </div>
+            <h3 class="blog-title">Five Tax Moves Growing Businesses Miss Before Year-End</h3>
+            <p class="blog-excerpt">The credits, elections, and timing decisions that quietly cost founders the most.</p>
+          </div>
+          <a href="blog-single.html?id=five-tax-moves" class="blog-read-more">Read Article <span class="arrow">→</span></a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="blog-card" data-category="accounting">
+          <div class="blog-img-wrapper">
+            <img src="assets/blog_accounting.webp" alt="Monthly Close" class="blog-img" loading="lazy">
+            <div class="blog-img-label">MONTHLY OPERATIONS</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">ACCOUNTING</span>
+              <span class="blog-dot">•</span>
+              <span>Jul 29, 2026</span>
+              <span class="blog-dot">•</span>
+              <span>9 min read</span>
+            </div>
+            <h3 class="blog-title">Why Your Monthly Close Shouldn't Take Three Weeks</h3>
+            <p class="blog-excerpt">A practical breakdown of what a modern close process actually looks like.</p>
+          </div>
+          <a href="blog-single.html?id=monthly-close" class="blog-read-more">Read Article <span class="arrow">→</span></a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="blog-card" data-category="cfo">
+          <div class="blog-img-wrapper">
+            <img src="assets/blog_coins.webp" alt="What Investors Look for" class="blog-img" loading="lazy">
+            <div class="blog-img-label">FUNDRAISING & EXIT</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">CFO INSIGHTS</span>
+              <span class="blog-dot">•</span>
+              <span>Jul 21, 2026</span>
+              <span class="blog-dot">•</span>
+              <span>8 min read</span>
+            </div>
+            <h3 class="blog-title">What Investors Actually Look for in Your Financials</h3>
+            <p class="blog-excerpt">The metrics, models, and red flags that come up most in diligence.</p>
+          </div>
+          <a href="blog-single.html?id=investors-financials" class="blog-read-more">Read Article <span class="arrow">→</span></a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="blog-card" data-category="strategy">
+          <div class="blog-img-wrapper">
+            <img src="assets/blog_whiteboard.webp" alt="Cost of Scaling" class="blog-img" loading="lazy">
+            <div class="blog-img-label">SCALING STRATEGY</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">BUSINESS STRATEGY</span>
+              <span class="blog-dot">•</span>
+              <span>Jul 16, 2026</span>
+              <span class="blog-dot">•</span>
+              <span>7 min read</span>
+            </div>
+            <h3 class="blog-title">The Real Cost of Scaling Without a Financial System</h3>
+            <p class="blog-excerpt">Why growth exposes weak financial infrastructure faster than anything else.</p>
+          </div>
+          <a href="blog-single.html?id=cost-of-scaling" class="blog-read-more">Read Article <span class="arrow">→</span></a>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="blog-card" data-category="trends">
+          <div class="blog-img-wrapper">
+            <img src="assets/blog_stethoscope.webp" alt="Healthcare Compliance" class="blog-img" loading="lazy">
+            <div class="blog-img-label">HEALTHCARE COMPLIANCE</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">INDUSTRY TRENDS</span>
+              <span class="blog-dot">•</span>
+              <span>Jul 3, 2026</span>
+              <span class="blog-dot">•</span>
+              <span>8 min read</span>
+            </div>
+            <h3 class="blog-title">How Healthcare Businesses Are Rethinking Compliance Costs</h3>
+            <p class="blog-excerpt">Shifting regulation is reshaping how healthcare operators plan their budgets.</p>
+          </div>
+          <a href="blog-single.html?id=healthcare-compliance" class="blog-read-more">Read Article <span class="arrow">→</span></a>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="blog-card" data-category="accounting">
+          <div class="blog-img-wrapper">
+            <img src="assets/blog_payroll.webp" alt="Payroll Compliance" class="blog-img" loading="lazy">
+            <div class="blog-img-label">PAYROLL COMPLIANCE</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">ACCOUNTING</span>
+              <span class="blog-dot">•</span>
+              <span>Jun 28, 2026</span>
+              <span class="blog-dot">•</span>
+              <span>5 min read</span>
+            </div>
+            <h3 class="blog-title">Payroll Compliance Mistakes That Trigger Audits</h3>
+            <p class="blog-excerpt">The most common missteps we see — and how to build a payroll process that avoids them.</p>
+          </div>
+          <a href="blog-single.html?id=payroll-mistakes" class="blog-read-more">Read Article <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Subscription Section -->
+  <section class="newsletter-sub-section">
+    <div class="section-container">
+      <div class="newsletter-card-wrapper">
+        <div class="news-left">
+          <span class="overhead-tag" style="color: var(--accent-green);">— STACKLY NEWSLETTER</span>
+          <h2 style="font-size: 2.2rem; font-weight: 800; color: var(--text-light); margin-top: 0.5rem; letter-spacing:-0.02em;">Stay Ahead of the Ledger</h2>
+          <p style="color: var(--text-light-muted); margin-top: 0.75rem; font-size: 0.95rem; line-height: 1.6;">
+            Get R&D tax compliance guides, burn rate strategy advice, and startup accounting tooltips delivered to your inbox every Thursday.
+          </p>
+        </div>
+        <div class="news-right">
+          <form class="news-form" onsubmit="event.preventDefault(); showToast('Subscribed to STACKLY Ledger newsletter!');">
+            <div style="display: flex; gap: 0.75rem; width:100%; flex-wrap: wrap;">
+              <input type="email" placeholder="Your work email" required style="flex:1; min-width: 220px; background-color: var(--border-color-dark); border: 1px solid rgba(255,255,255,0.08); padding: 0.95rem; border-radius: 12px; font-family: inherit; font-size: 0.95rem; color: var(--text-light); outline:none;">
+              <button type="submit" class="btn btn-primary" style="background-color: var(--accent-green); color: var(--bg-dark); font-weight: 700; border-radius: 12px; padding: 0.95rem 1.75rem; border:none; cursor:pointer;">Subscribe</button>
+            </div>
+            <p style="font-size: 0.75rem; color: var(--text-light-muted); margin-top: 0.75rem;">Join 4,200+ founders. No spam. Unsubscribe anytime.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Orange Bottom CTA Section -->
+  <section class="cta-section">
+    <div class="cta-container">
+      <h2 class="cta-title">Ready to Make Your Numbers Work Harder?</h2>
+      <p class="cta-desc">Let's build a smarter financial future for your business.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer" id="contact">
+    <div class="footer-container">
+      <!-- Column 1: Logo & Info -->
+      <div class="footer-col col-info">
+        <a href="index.html" class="logo footer-logo">
+          <img src="assets/blue logo.webp" alt="Stackly Logo" style="height: 32px; width: auto; object-fit: contain; display: block;">
+        </a>
+        <p class="footer-about-text">
+          Accounting intelligence for businesses that want to move forward.
+        </p>
+      </div>
+
+      <!-- Column 2: Services -->
+      <div class="footer-col">
+        <h4 class="footer-heading">services</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="blog.html">Insights Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Info</h4>
+        <address class="footer-contact">
+          <p>Email: <a href="mailto:hello@stackly.com">hello@stackly.com</a></p>
+          <p>Phone: +91 (000) 000-0000</p>
+          <p>Address: Stackly Salem Office, Salem, Tamil Nadu, India</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stackly Services LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+  <script src="animations.js"></script>
+
+  <!-- Filter Logic Script -->
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(button => {
+      button.addEventListener('click', () => {
+        // Toggle Active
+        document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const filter = button.getAttribute('data-filter');
+        
+        // Filter Featured Post
+        const featured = document.getElementById('featuredPost');
+        if (featured) {
+          if (filter === 'all' || featured.getAttribute('data-category') === filter) {
+            featured.style.display = 'grid';
+          } else {
+            featured.style.display = 'none';
+          }
+        }
+
+        // Filter Grid
+        const cards = document.querySelectorAll('.blog-card');
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Programmatic filter click
+    function filterBlog(category) {
+      const btn = document.querySelector(`.filter-btn[data-filter="${category}"]`);
+      if (btn) {
+        btn.click();
+        const grid = document.getElementById('blogGrid');
+        if (grid) {
+          grid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    }
+  </script>
+</body>
+</html>
