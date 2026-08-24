@@ -16,6 +16,19 @@
 </head>
 <body>
 
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo-wrap">
+        <img src="assets/blue logo.webp" alt="Stackly Logo">
+        <div class="preloader-spinner"></div>
+      </div>
+      <div class="preloader-bar-bg">
+        <div class="preloader-bar"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- Navigation Header -->
   <header class="main-header" id="header">
     <div class="nav-container">
@@ -98,7 +111,7 @@
         <h2>Create Your Account</h2>
         <p class="subtitle">Set up access to the Stackly client portal.</p>
 
-        <form class="auth-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Account registration simulated!'); window.location.href='login.html';">
+        <form class="auth-form" action="#" method="POST" onsubmit="event.preventDefault(); const p = document.getElementById('password').value; const cp = document.getElementById('confirm-password').value; if (p !== cp) { if (window.showToast) { window.showToast('Passwords do not match!', 'info'); } else { alert('Passwords do not match!'); } return false; } if (window.showToast) { window.showToast('Account registration simulated!', 'success'); } else { alert('Account registration simulated!'); } setTimeout(() => { window.location.href='404.html'; }, 1500);">
           <div class="auth-input-group">
             <input type="text" id="fullname" class="auth-input" required>
             <label for="fullname" class="auth-label">Full Name</label>
@@ -134,7 +147,7 @@
           <div class="auth-options">
             <label class="checkbox-label" style="display: flex; align-items: flex-start; gap: 0.5rem; line-height: 1.4; font-size: 0.85rem;">
               <input type="checkbox" id="terms" required style="margin-top: 3px;">
-              <span>I agree to Stackly's <a href="#" style="color: #3B82F6; font-weight: 700;">Terms of Service</a> and <a href="#" style="color: #3B82F6; font-weight: 700;">Privacy Policy</a>.</span>
+              <span>I agree to Stackly's <a href="404.html" style="color: #3B82F6; font-weight: 700;">Terms of Service</a> and <a href="404.html" style="color: #3B82F6; font-weight: 700;">Privacy Policy</a>.</span>
             </label>
           </div>
 
@@ -178,11 +191,11 @@
       <div class="footer-col">
         <h4 class="footer-heading">Company</h4>
         <ul class="footer-links">
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="#">Our Team</a></li>
-          <li><a href="#">Careers</a></li>
-          <li><a href="blog.html">Insights Blog</a></li>
-          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="404.html">Accounting</a></li>
+          <li><a href="404.html">Our Team</a></li>
+          <li><a href="404.html">Careers</a></li>
+          <li><a href="404.html">Insights Blog</a></li>
+          <li><a href="404.html">Privacy Policy</a></li>
         </ul>
       </div>
 

@@ -101,3 +101,13 @@ window.showToast = (message, type = 'success') => {
     setTimeout(() => { toast.remove(); }, 300);
   }, 3000);
 };
+
+// Page Preloader Fade-out Logic
+document.addEventListener('DOMContentLoaded', () => {
+  const preloader = document.getElementById('preloader');
+  if (preloader) {
+    setTimeout(() => {
+      preloader.classList.add('fade-out');
+    }, 1500);
+  }
+});

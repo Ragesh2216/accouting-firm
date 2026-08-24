@@ -16,6 +16,19 @@
 </head>
 <body>
 
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo-wrap">
+        <img src="assets/blue logo.webp" alt="Stackly Logo">
+        <div class="preloader-spinner"></div>
+      </div>
+      <div class="preloader-bar-bg">
+        <div class="preloader-bar"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- Navigation Header -->
   <header class="main-header" id="header">
     <div class="nav-container">
@@ -57,8 +70,8 @@
 
   <!-- Contact Form & Details Section -->
   <section class="contact-section">
-    <div class="section-container" style="padding-top: 2rem;">
-      <div class="contact-details-grid">
+    <div class="section-container" style="padding: 2rem 1.5rem 0 1.5rem;">
+      <div class="contact-details-grid" style="grid-template-columns: 1fr; max-width: 800px; margin: 2rem auto 0 auto; gap: 2.5rem;">
         <!-- Left Column: Details & Form -->
         <div class="contact-left-col">
           <div class="contact-info-block">
@@ -89,7 +102,7 @@
           <!-- Embedded Form as requested by user -->
           <div class="contact-form-wrapper" style="padding: 2.5rem; border-radius: 20px; background-color: var(--bg-secondary); border: 1px solid var(--border-color); margin-top: 2rem;">
             <h3 class="form-title" style="margin-bottom: 1.5rem; font-size: 1.4rem;">Send a Message</h3>
-            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); if (window.showToast) { window.showToast('Inquiry submitted successfully! Redirecting...', 'success'); } else { alert('Message sent successfully!'); } setTimeout(() => { window.location.href='404.html'; }, 1500);">
               <div class="form-row">
                 <div class="form-group">
                   <input type="text" id="firstName" class="form-input" placeholder=" " required>
@@ -142,6 +155,107 @@
     </div>
   </section>
 
+  <!-- Section 1: Onboarding Process -->
+  <section class="process-section" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);">
+    <div class="section-container" style="padding: 2.5rem 1.5rem;">
+      <div style="text-align: center; margin-bottom: 2.5rem;">
+        <span class="overhead-tag">— STEP-BY-STEP</span>
+        <h2 class="section-title" style="font-size: 2.2rem; font-weight: 800; margin-top: 0.5rem;">How Onboarding Works</h2>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 0.5rem auto 0 auto; font-size: 0.95rem; line-height: 1.6;">
+          Transitioning to Stackly is smooth and secure. We handle the heavy lifting while you focus on growth.
+        </p>
+      </div>
+      <div class="process-steps-grid">
+        <div class="process-card">
+          <div class="step-num">01</div>
+          <h3 class="step-title">Discovery Call</h3>
+          <p class="step-text">Book a call to align on your bookkeeping, tax compliance, or fractional CFO advisory needs.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">02</div>
+          <h3 class="step-title">Custom Proposal</h3>
+          <p class="step-text">We design a fixed-fee plan tailored to your business stage, complexity, and transaction volume.</p>
+        </div>
+        <div class="process-card">
+          <div class="step-num">03</div>
+          <h3 class="step-title">Seamless Handover</h3>
+          <p class="step-text">We take over communication with your previous accountant and migrate your historical ledgers securely.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Contact FAQ Accordion -->
+  <section class="faq-section" style="border-top: 1px solid var(--border-color);">
+    <div class="section-container" style="padding: 2.5rem 1.5rem;">
+      <span class="overhead-tag" style="text-align: center; display: block;">FAQ</span>
+      <h2 class="section-title" style="text-align: center; margin-bottom: 2.5rem;">Frequently Asked Questions</h2>
+      
+      <div class="faq-grid" style="max-width: 800px; margin: 0 auto;">
+        <div class="faq-item">
+          <button class="faq-question">What is your typical response time for support?</button>
+          <div class="faq-answer">
+            <p>Our team responds to all portal inquiries within 1 business day. For urgent tax or audit support, premium plan subscribers get direct access to their dedicated CPA via Slack.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What documentation do I need to prepare before onboarding?</button>
+          <div class="faq-answer">
+            <p>You only need to supply your company registration documents, recent bank statements, and access to your QuickBooks or Xero account if you are migrating. We guide you through everything.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you offer support for international entities?</button>
+          <div class="faq-answer">
+            <p>Yes. We support global businesses with US and Indian entity filing, transfer pricing compliance, double taxation avoidance, and cross-border bookkeeping setups.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Our Presence -->
+  <section class="offices-section" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="section-container" style="padding: 2.5rem 1.5rem;">
+      <div style="text-align: center; margin-bottom: 2.5rem;">
+        <span class="overhead-tag">— GLOBAL REACH</span>
+        <h2 class="section-title" style="font-size: 2.2rem; font-weight: 800; margin-top: 0.5rem;">Our Office Presence</h2>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 0.5rem auto 0 auto; font-size: 0.95rem; line-height: 1.6;">
+          Connect with us in person or book a virtual session with our advisors.
+        </p>
+      </div>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+        <!-- Bangalore Office -->
+        <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 2.5rem; border-radius: 20px; transition: all 0.3s ease;">
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; color: var(--bg-dark);">Bengaluru HQ</h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1.5rem; min-height: 80px;">
+            Evolve Studio, Begur - Koppa Road, Suraksha Nagar, Yelenahalli, Begur, Bengaluru, Karnataka 560068
+          </p>
+          <a href="404.html" class="btn btn-dark" style="display: inline-flex; border-radius: 10px; font-size: 0.85rem; padding: 0.7rem 1.4rem; text-decoration: none; text-align: center; font-weight: 700;">View Map ↗</a>
+        </div>
+        
+        <!-- Salem Office -->
+        <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 2.5rem; border-radius: 20px; transition: all 0.3s ease;">
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; color: var(--bg-dark);">Salem Hub</h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1.5rem; min-height: 80px;">
+            Stackly Salem Office, Salem City, Tamil Nadu, India
+          </p>
+          <a href="404.html" class="btn btn-dark" style="display: inline-flex; border-radius: 10px; font-size: 0.85rem; padding: 0.7rem 1.4rem; text-decoration: none; text-align: center; font-weight: 700;">View Map ↗</a>
+        </div>
+        
+        <!-- Virtual Office -->
+        <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 2.5rem; border-radius: 20px; transition: all 0.3s ease;">
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; color: var(--bg-dark);">Virtual Consultation</h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1.5rem; min-height: 80px;">
+            Secure video meetings and live chat support inside the Stackly Client Portal.
+          </p>
+          <a href="404.html" class="btn btn-dark" style="display: inline-flex; border-radius: 10px; font-size: 0.85rem; padding: 0.7rem 1.4rem; text-decoration: none; text-align: center; font-weight: 700;">Schedule Meet ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Footer -->
   <footer class="main-footer" id="contact">
     <div class="footer-container">
@@ -172,11 +286,11 @@
       <div class="footer-col">
         <h4 class="footer-heading">Company</h4>
         <ul class="footer-links">
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="#">Our Team</a></li>
-          <li><a href="#">Careers</a></li>
-          <li><a href="blog.html">Insights Blog</a></li>
-          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="404.html">Accounting</a></li>
+          <li><a href="404.html">Our Team</a></li>
+          <li><a href="404.html">Careers</a></li>
+          <li><a href="404.html">Insights Blog</a></li>
+          <li><a href="404.html">Privacy Policy</a></li>
         </ul>
       </div>
 
@@ -200,5 +314,18 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script src="script.js"></script>
   <script src="animations.js"></script>
+  <script>
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const item = button.parentElement;
+        document.querySelectorAll('.faq-item').forEach(el => {
+          if (el !== item) {
+            el.classList.remove('active');
+          }
+        });
+        item.classList.toggle('active');
+      });
+    });
+  </script>
 </body>
 </html>
