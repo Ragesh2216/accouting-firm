@@ -4551,12 +4551,50 @@ img {
   }
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 991px) {
   .contact-details-grid {
     grid-template-columns: 1fr;
     gap: 3rem;
   }
+
+  /* Prevent floating label overlap/hiding issue on mobile/tablet */
+  .form-group {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .form-label {
+    position: relative;
+    top: auto !important;
+    left: auto !important;
+    margin-bottom: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    pointer-events: auto;
+    background-color: transparent !important;
+    padding: 0 !important;
+  }
+
+  .form-input:focus ~ .form-label,
+  .form-input:not(:placeholder-shown) ~ .form-label,
+  .form-textarea:focus ~ .form-label,
+  .form-textarea:not(:placeholder-shown) ~ .form-label {
+    position: relative;
+    top: auto !important;
+    left: auto !important;
+    font-size: 0.85rem;
+    color: #3B82F6;
+    background-color: transparent !important;
+    padding: 0 !important;
+    margin-bottom: 0.5rem;
+  }
+
+  .form-input, .form-textarea {
+    padding: 0.85rem 1rem;
+  }
 }
+
 
 /* ==========================================================================
    Blog Single Page Styles
@@ -4757,4 +4795,72 @@ img {
   60% { width: 75%; }
   100% { width: 100%; }
 }
+
+/* Footer Social Icons */
+.footer-socials {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.social-icon-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.04);
+  color: var(--text-light-muted);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+}
+
+.social-icon-link svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.social-icon-link:hover {
+  background-color: var(--accent-green);
+  color: var(--bg-dark);
+  border-color: var(--accent-green);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px var(--accent-green-glow);
+}
+
+/* Textarea static label layout (prevents overlap/wrapping issues on all viewports) */
+.static-label-group {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.5rem;
+}
+
+.static-label-group .form-label {
+  position: relative;
+  top: auto !important;
+  left: auto !important;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  pointer-events: auto;
+  background-color: transparent !important;
+  padding: 0 !important;
+}
+
+.static-label-group .form-textarea:focus ~ .form-label,
+.static-label-group .form-textarea:not(:placeholder-shown) ~ .form-label {
+  position: relative;
+  top: auto !important;
+  left: auto !important;
+  font-size: 0.9rem;
+  color: #3B82F6;
+  background-color: transparent !important;
+  padding: 0 !important;
+}
+
+
 
