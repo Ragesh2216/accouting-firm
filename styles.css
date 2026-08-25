@@ -282,9 +282,14 @@ img {
   letter-spacing: 0.02em;
 }
 
+.logo img {
+  filter: hue-rotate(220deg) saturate(1.1) brightness(1.02);
+  transition: filter 0.3s ease;
+}
+
 .logo-text {
   font-weight: 800;
-  color: #3B82F6; /* Vibrant blue logo text */
+  color: var(--accent-green) !important; /* Vibrant green logo text matching nav button background */
 }
 
 /* Nav Menu */
@@ -343,6 +348,10 @@ img {
 .nav-btn:hover {
   background-color: var(--accent-green-hover);
   transform: translateY(-1px);
+}
+
+.nav-btn:hover .btn-arrow-icon {
+  transform: translate(2px, -2px);
 }
 
 /* Hamburger toggle */
@@ -4334,7 +4343,7 @@ img {
 
 .auth-visual-side .logo-text {
   font-weight: 800;
-  color: #3B82F6;
+  color: var(--accent-green);
   font-size: 1.3rem;
   letter-spacing: 0.05em;
 }
@@ -4748,6 +4757,7 @@ img {
   height: 48px;
   object-fit: contain;
   animation: preloaderPulse 1.6s ease-in-out infinite;
+  filter: hue-rotate(220deg) saturate(1.1) brightness(1.02);
 }
 
 .preloader-spinner {
@@ -4756,8 +4766,8 @@ img {
   left: 0;
   width: 100%;
   height: 100%;
-  border: 3px solid rgba(59, 130, 246, 0.08);
-  border-top: 3px solid #3B82F6;
+  border: 3px solid rgba(180, 240, 36, 0.08);
+  border-top: 3px solid var(--accent-green);
   border-radius: 50%;
   animation: preloaderSpin 1s linear infinite;
 }
@@ -4774,7 +4784,7 @@ img {
 .preloader-bar {
   width: 0%;
   height: 100%;
-  background: linear-gradient(90deg, #3B82F6, #B4F024);
+  background: var(--accent-green);
   border-radius: 10px;
   animation: preloaderProgress 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
