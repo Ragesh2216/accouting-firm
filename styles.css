@@ -282,8 +282,8 @@ img {
   letter-spacing: 0.02em;
 }
 
-.logo img {
-  filter: hue-rotate(220deg) saturate(1.1) brightness(1.02);
+.logo img,
+.mobile-logo img {
   transition: filter 0.3s ease;
 }
 
@@ -4757,7 +4757,6 @@ img {
   height: 48px;
   object-fit: contain;
   animation: preloaderPulse 1.6s ease-in-out infinite;
-  filter: hue-rotate(220deg) saturate(1.1) brightness(1.02);
 }
 
 .preloader-spinner {
